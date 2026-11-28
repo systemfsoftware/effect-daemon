@@ -19,7 +19,8 @@
       systems = [ "x86_64-linux" "aarch64-linux" ];
       forEachSystem = fn: lib.genAttrs systems (system: fn nixpkgs.legacyPackages.${system});
 
-      # This repository's own public packages, as tarballs downstream flakes consume the same way.
+      # This repository's own packages, packed as tarballs for the release workflow to publish to npm.
+      # Consumers install `@systemfsoftware/*` from the npm registry, never from these outputs.
       workspaceOf = pkgs:
         pnpm-release-management.lib.mkPnpmWorkspacePackages {
           inherit pkgs;
