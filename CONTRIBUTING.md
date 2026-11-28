@@ -4,7 +4,7 @@
 
 - Nix with flakes
 - GNU coreutils: the setup command uses `cp -L --no-preserve=mode`
-- Node.js 24
+- Node.js 26
 - pnpm (the version pinned in `package.json`'s `packageManager`)
 
 The dev shell (`nix develop`, or direnv) puts every tool on PATH, dprint (from the systemfsoftware/dprint flake) included. Outside the dev shell, dprint is not on PATH.
