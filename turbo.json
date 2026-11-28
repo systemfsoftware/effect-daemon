@@ -9,6 +9,7 @@
     "PLAYWRIGHT_BROWSERS_PATH",
     "VITEST_MAX_WORKERS"
   ],
+  "globalEnv": ["NODE_RUNTIME_VERSION"],
   "tasks": {
     "build": {
       "outputLogs": "new-only",
