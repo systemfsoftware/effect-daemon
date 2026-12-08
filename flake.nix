@@ -7,7 +7,7 @@
   };
 
   inputs = {
-    core.url = "github:systemfsoftware/systemfsoftware/15b4d2ab1e2af0a154fad2b9af7bd1f6449b3606";
+    core.url = "github:systemfsoftware/systemfsoftware/39013570214f90d8a52db0448302e01d20d58123";
     nixpkgs.follows = "core/nixpkgs";
     pnpm-release-management.url = "github:systemfsoftware/pnpm-release-management";
     dprint.url = "github:systemfsoftware/dprint";
