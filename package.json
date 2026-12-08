@@ -19,14 +19,14 @@
     "prepare": "effect-tsgo patch --oxlint --no-typescript"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21",
-    "@commitlint/config-conventional": "^21",
-    "@commitlint/types": "^21",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "@effect/tsgo": "catalog:",
     "oxlint": "catalog:oxlint",
     "oxlint-tsgolint": "catalog:oxlint",
     "tstyche-typescript": "npm:typescript@6.0.3",
-    "turbo": "^2",
+    "turbo": "^2.11.13",
     "typescript": "catalog:"
   },
   "packageManager": "pnpm@12.9.0"

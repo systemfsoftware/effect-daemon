@@ -47,28 +47,28 @@
   },
   "dependencies": {
     "@effect/platform-node": "catalog:",
-    "@systemfsoftware/effect-cell-types": "^12.1.4",
+    "@systemfsoftware/effect-cell-types": "^12.2.7",
     "@systemfsoftware/effect-daemon-conformance": "workspace:^",
     "@systemfsoftware/effect-daemon-spec": "workspace:^",
-    "@systemfsoftware/effect-readiness": "^1.1.2"
+    "@systemfsoftware/effect-readiness": "^1.1.4"
   },
   "devDependencies": {
     "@microsoft/api-extractor": "catalog:",
     "@systemfsoftware/arethetypeswrong-cli": "catalog:",
-    "@systemfsoftware/conformance-spec": "^1.1.4",
-    "@systemfsoftware/effect-gherkin-spec": "^8.1.4",
-    "@systemfsoftware/effect-schema-law": "^6.1.5",
-    "@systemfsoftware/effect-schema-vite": "^3.1.6",
-    "@systemfsoftware/oxlint-config-recommended": "^10.0.2",
+    "@systemfsoftware/conformance-spec": "^1.1.11",
+    "@systemfsoftware/effect-gherkin-spec": "^8.4.6",
+    "@systemfsoftware/effect-schema-law": "^6.2.3",
+    "@systemfsoftware/effect-schema-vite": "^3.1.13",
+    "@systemfsoftware/oxlint-config-recommended": "^6.0.1",
     "@systemfsoftware/stryker-config": "^0.3.3",
     "@systemfsoftware/stryker-ignorer-effect-schema-declarations": "catalog:stryker",
     "@systemfsoftware/stryker-ignorer-in-source-vitest-block": "catalog:stryker",
     "@systemfsoftware/stryker-js": "catalog:stryker",
     "@systemfsoftware/stryker-js-typescript-checker": "catalog:stryker",
     "@systemfsoftware/stryker-js-vitest-runner": "catalog:stryker",
-    "@systemfsoftware/tsconfig": "^2.1.0",
+    "@systemfsoftware/tsconfig": "^2.3.2",
     "@systemfsoftware/tsdown-config": "^0.2.4",
-    "@systemfsoftware/vitest": "^4.1.1",
+    "@systemfsoftware/vitest": "^4.4.3",
     "@systemfsoftware/vitest-config": "^0.2.4",
     "@types/node": "catalog:",
     "effect": "catalog:",
@@ -79,7 +79,7 @@
     "vitest": "catalog:"
   },
   "peerDependencies": {
-    "effect": "^4.2.1",
+    "effect": "^4.1.2",
     "typescript": ">=7.0.0"
   },
   "publishConfig": {
