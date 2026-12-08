@@ -46,10 +46,10 @@ catalog:
   react-dom: ^19.3.0
   react-error-boundary: ^6.1.6
   scheduler: ^0.28.0
-  storybook: ^10.6.1
+  storybook: ^11.0.2
   type-fest: ^6.0.3
-  "@storybook/addon-vitest": ^10.6.1
-  "@storybook/react-vite": ^10.6.1
+  "@storybook/addon-vitest": ^11.0.2
+  "@storybook/react-vite": ^11.0.2
   "@vitest/browser": ^5.0.5
   "@vitest/browser-playwright": ^5.0.5
   playwright: ^1.64.0
