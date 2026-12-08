@@ -60,7 +60,7 @@
     "@systemfsoftware/effect-schema-law": "^6.1.5",
     "@systemfsoftware/effect-schema-vite": "^3.1.6",
     "@systemfsoftware/effect-spec-runtime": "^1.1.5",
-    "@systemfsoftware/oxlint-config-recommended": "^6.0.1",
+    "@systemfsoftware/oxlint-config-recommended": "^10.0.2",
     "@systemfsoftware/stryker-config": "^0.2.1",
     "@systemfsoftware/stryker-ignorer-effect-schema-declarations": "catalog:stryker",
     "@systemfsoftware/stryker-ignorer-in-source-vitest-block": "catalog:stryker",

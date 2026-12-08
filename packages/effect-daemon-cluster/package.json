@@ -59,7 +59,7 @@
     "@systemfsoftware/effect-gherkin-spec": "^8.1.4",
     "@systemfsoftware/effect-schema-law": "^6.1.5",
     "@systemfsoftware/effect-schema-vite": "^3.1.6",
-    "@systemfsoftware/oxlint-config-recommended": "^6.0.1",
+    "@systemfsoftware/oxlint-config-recommended": "^10.0.2",
     "@systemfsoftware/tsconfig": "^2.1.0",
     "@systemfsoftware/tsdown-config": "^0.1.2",
     "@systemfsoftware/vitest": "^4.1.1",
