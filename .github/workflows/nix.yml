@@ -16,6 +16,6 @@ concurrency:
 jobs:
   nix:
     name: nix
-    uses: systemfsoftware/systemfsoftware/.github/workflows/reusable-nix.yml@b146694efe1139948c03bd9e9e366c725252c0d1
+    uses: systemfsoftware/systemfsoftware/.github/workflows/reusable-nix.yml@0ab2e4d450b922dfa9ed132c83870383ca33efa5
     with:
       systems: '[{"system": "x86_64-linux", "runner": "ubuntu-latest"}]'
