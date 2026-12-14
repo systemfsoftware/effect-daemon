@@ -664,7 +664,7 @@
       },
       "locked": {
         "lastModified": 1797179969,
-        "narHash": "sha256-SQ5cmtAP8aPyW1AbY2D2dbpVJG4QO2hhe/oKYSFb4J8=",
+        "narHash": "sha256-8QLMHP2vzo6YIwMoyqwtWzunB5xW2ewdavMPSifhUP4=",
         "owner": "systemfsoftware",
         "repo": "pnpm-release-management",
         "rev": "6de7129dac3a07d3bfc0ad7954fe2b46344267f0",
