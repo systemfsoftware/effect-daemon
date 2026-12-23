@@ -1,0 +1,4 @@
+"@systemfsoftware/effect-daemon-spec@6.0.8":
+  dir: packages/effect-daemon-spec
+  intents:
+    - pnpm-versioning
