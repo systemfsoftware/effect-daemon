@@ -14,7 +14,7 @@
 
 ## 1.1.0
 
-### Patch Changes
+### Minor Changes
 
 - Run singletons across processes over Postgres. `ClusterMedium.sqlRunnerLayer` builds `Sharding` over `SqlRunnerStorage` with no-op runner transport, health and message storage, from a caller's `SqlClient` and `ClusterMedium.SqlRunnerSettings`. The oldest live runner owns every shard, so a joining process waits as a standby, and a runner whose sessions are gone leaves at the next assignment poll. The layer fails with `RunnerSessionsUnnamed` unless the client's sessions carry the runner address as `application_name`.
 
