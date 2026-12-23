@@ -93,6 +93,9 @@ overrides:
   "@systemfsoftware/effect-gherkin-spec": 8.1.4
   "@systemfsoftware/vitest": 4.1.1
   "@systemfsoftware/oxlint-plugin-effect-schema": 6.0.5
+versioning:
+  changelog:
+    storage: repository
 packages:
   - packages/*
 supportedArchitectures:

@@ -6,7 +6,7 @@ name: CI
 # and the change-intent check are steps of the same job. A newer push to a pull request cancels its older run.
 on:
   push:
-    branches: [main]
+    branches: [main, beta]
   pull_request:
   workflow_dispatch:
 
