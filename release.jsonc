@@ -5,9 +5,8 @@
   // published to npm through trusted publishing.
   "base": "main",
   "branch": "changeset-release/main",
-  "versioning": {
-    "strategy": "changesets",
-  },
+  // pnpm plans and writes versions. A push to `beta` releases prereleases.
+  "versioning": {},
   // A pull request whose head moves a publishable package's turbo `build` hash
   // away from the base ships an intent naming that package.
   "gate": { "strategy": "turbo", "task": "build" },
