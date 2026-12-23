@@ -16,6 +16,19 @@ queue_rules:
     merge_conditions:
       - check-success = checks / check
 
+  - name: beta-sync
+    merge_method: merge
+    batch_size: 1
+    queue_conditions:
+      - base = beta
+      - head = changeset-release/sync-beta
+      - or:
+          - check-success = harness / review-gate
+          - approved-reviews-by = ryanleecode
+      - check-success = checks / check
+    merge_conditions:
+      - check-success = checks / check
+
   - name: default
     queue_conditions:
       # Subtree PRs merge via the subtree queue above; a subtree
