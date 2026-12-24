@@ -186,7 +186,11 @@ const stdinOf = (
   Option.flatMap(
     Option.fromNullishOr(command.options.stdin),
     (input) =>
-      typeof input === 'string' ? Option.none() : Stream.isStream(input) ? Option.some(input) : pipedStream(input),
+      typeof input === 'string' || typeof input === 'number'
+        ? Option.none()
+        : Stream.isStream(input)
+        ? Option.some(input)
+        : pipedStream(input),
   )
 
 const handleOf = (
@@ -197,6 +201,7 @@ const handleOf = (
   ChildProcessSpawner.makeHandle({
     pid: ChildProcessSpawner.ProcessId(index + 1),
     exitCode: Deferred.await(incarnation.exit),
+    exitStatus: Effect.map(Deferred.await(incarnation.exit), (code) => ({ _tag: 'Exited', code })),
     isRunning: Effect.map(Deferred.isDone(incarnation.exit), (exited) => !exited),
     kill: (options) => kill(registry, incarnation, options),
     stdin: Sink.drain,
