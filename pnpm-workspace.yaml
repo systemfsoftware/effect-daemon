@@ -10,7 +10,7 @@ allowBuilds:
   ssh2: false
   unrs-resolver: false
 catalog:
-  typescript: ^7.0.2
+  typescript: ^7.1.2
   microsandbox: 0.8.4
   "@systemfsoftware/arethetypeswrong-cli": ^4.2.0
   "@effect/platform-node": 4.2.1
