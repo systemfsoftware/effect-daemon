@@ -13,13 +13,13 @@ catalog:
   typescript: ^7.0.2
   microsandbox: 0.8.4
   "@systemfsoftware/arethetypeswrong-cli": ^4.2.0
-  "@effect/platform-node": 4.1.2
-  "@effect/platform-bun": 4.1.2
-  "@effect/platform-node-shared": 4.1.2
-  effect: 4.1.2
-  "@effect/sql-pglite": 4.1.2
+  "@effect/platform-node": 4.2.1
+  "@effect/platform-bun": 4.2.1
+  "@effect/platform-node-shared": 4.2.1
+  effect: 4.2.1
+  "@effect/sql-pglite": 4.2.1
   "@effect/tsgo": 0.64.1
-  "@effect/opentelemetry": 4.1.2
+  "@effect/opentelemetry": 4.2.1
   "@opentelemetry/sdk-trace-base": ^2.12.0
   "@opentelemetry/api": ^1.9.0
   "@opentelemetry/resources": ^2.12.0
@@ -28,7 +28,7 @@ catalog:
   "@noble/hashes": ^2.4.0
   vitest: ^5.1.2
   "@vitest/coverage-v8": ^5.1.2
-  "@vitest/coverage-istanbul": ^5.0.5
+  "@vitest/coverage-istanbul": ^5.1.2
   vite: ^8.4.0
   tsdown: ^0.23.8
   rimraf: ^6.1.4
@@ -50,8 +50,8 @@ catalog:
   type-fest: ^6.0.3
   "@storybook/addon-vitest": ^11.0.2
   "@storybook/react-vite": ^11.0.2
-  "@vitest/browser": ^5.0.5
-  "@vitest/browser-playwright": ^5.0.5
+  "@vitest/browser": ^5.1.2
+  "@vitest/browser-playwright": ^5.1.2
   playwright: ^1.64.0
   "@pnpm/logger": ^1100.0.0
   "@pnpm/workspace.projects-reader": ^1101.1.9
@@ -60,7 +60,7 @@ catalog:
 catalogMode: prefer
 catalogs:
   peers:
-    effect: ^4.1.2
+    effect: ^4.2.1
   oxlint:
     oxlint: ~1.90.0
     "@oxlint/plugins": ~1.90.0
@@ -87,11 +87,11 @@ overrides:
   # uses 0.28; the split forks vite and therefore vitest into two physical builds
   # per peer context. One esbuild keeps one vitest (issue #304 guard).
   esbuild: ^0.28.2
-  "@systemfsoftware/conformance-spec": 1.1.4
-  "@systemfsoftware/effect-sim-kernel": 2.0.5
-  "@systemfsoftware/effect-spec-runtime": 1.1.5
-  "@systemfsoftware/effect-gherkin-spec": 8.1.4
-  "@systemfsoftware/vitest": 4.1.1
+  "@systemfsoftware/conformance-spec": 1.1.12
+  "@systemfsoftware/effect-sim-kernel": 2.1.6
+  "@systemfsoftware/effect-spec-runtime": 1.4.7
+  "@systemfsoftware/effect-gherkin-spec": 8.4.7
+  "@systemfsoftware/vitest": 4.4.4
   "@systemfsoftware/oxlint-plugin-effect-schema": 6.0.5
 versioning:
   changelog:
