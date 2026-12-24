@@ -10,7 +10,7 @@ signal reported as observed, and its shutdown mapped onto SIGTERM and SIGKILL.
 pnpm add @systemfsoftware/effect-daemon-process effect
 ```
 
-Its peer dependencies, `effect@^4.1.2` and `typescript@>=7.0.0`, come from your project: this package declares them but does not install them, so one copy is shared with the rest of your project.
+Its peer dependencies, `effect@^4.2.1` and `typescript@>=7.0.0`, come from your project: this package declares them but does not install them, so one copy is shared with the rest of your project.
 
 ## Features
 
