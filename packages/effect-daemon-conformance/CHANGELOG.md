@@ -1,5 +1,11 @@
 # @systemfsoftware/effect-daemon-conformance
 
+## 1.1.0
+
+### Minor Changes
+
+- Require `effect` 4.2.1 or newer.
+
 ## 1.0.6
 
 ### Patch Changes

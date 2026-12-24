@@ -1,4 +1,24 @@
+"@systemfsoftware/effect-daemon-cluster@1.2.0":
+  dir: packages/effect-daemon-cluster
+  intents:
+    - quick-owls-bow
+"@systemfsoftware/effect-daemon-conformance@1.1.0":
+  dir: packages/effect-daemon-conformance
+  intents:
+    - quick-owls-bow
+"@systemfsoftware/effect-daemon-process@1.1.0":
+  dir: packages/effect-daemon-process
+  intents:
+    - quick-owls-bow
+"@systemfsoftware/effect-daemon-socket@1.1.0":
+  dir: packages/effect-daemon-socket
+  intents:
+    - quick-owls-bow
 "@systemfsoftware/effect-daemon-spec@6.0.8":
   dir: packages/effect-daemon-spec
   intents:
     - pnpm-versioning
+"@systemfsoftware/effect-daemon-spec@6.1.0":
+  dir: packages/effect-daemon-spec
+  intents:
+    - quick-owls-bow

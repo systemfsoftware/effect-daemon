@@ -1,5 +1,11 @@
 # @systemfsoftware/effect-daemon-cluster
 
+## 1.2.0
+
+### Minor Changes
+
+- Require `effect` 4.2.1 or newer.
+
 ## 1.1.2
 
 ### Patch Changes
