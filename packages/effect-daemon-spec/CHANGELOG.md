@@ -1,5 +1,11 @@
 # @systemfsoftware/effect-daemon-spec
 
+## 6.1.0
+
+### Minor Changes
+
+- Require `effect` 4.2.1 or newer.
+
 ## 6.0.8
 
 ### Patch Changes
