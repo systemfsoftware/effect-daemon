@@ -1,5 +1,11 @@
 # @systemfsoftware/effect-daemon-spec
 
+## 6.0.8
+
+### Patch Changes
+
+- Releases are versioned by pnpm from this version on. The published code is unchanged.
+
 ## 6.0.6
 
 ### Patch Changes
