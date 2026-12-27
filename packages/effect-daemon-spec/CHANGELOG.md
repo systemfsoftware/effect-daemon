@@ -1,5 +1,15 @@
 # @systemfsoftware/effect-daemon-spec
 
+## 6.1.0
+
+### Minor Changes
+
+- Require `effect` 4.2.1 or newer.
+
+### Patch Changes
+
+- A supervisor step no longer validates its whole state several times. The supervisor builds that state itself from a policy checked once, so a step now costs about the same however many children the supervisor has.
+
 ## 6.0.8
 
 ### Patch Changes
