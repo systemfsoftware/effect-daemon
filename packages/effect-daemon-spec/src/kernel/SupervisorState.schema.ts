@@ -42,8 +42,8 @@ export const SupervisorCore = Schema.Struct({
 export type SupervisorCore = typeof SupervisorCore.Type
 
 /**
- * A supervisor's core inside one of its own states or decisions. The kernel is its only maker: it builds each core from
- * a policy that was decoded once and from children it wrote itself. Checking every child again wherever a state or a
+ * A supervisor's core inside one of its own states or decisions. The kernel is its only maker: `initialStateOf` checks
+ * the first core in full, and each later one is that core with children the kernel wrote itself. Checking every child again wherever a state or a
  * decision is built would make one step cost as much as the supervisor has children.
  */
 export const HeldCore = Schema.declare<SupervisorCore>(
@@ -98,20 +98,22 @@ export class Terminated extends Schema.TaggedClass<Terminated, { readonly brand:
 export const SupervisorState = Schema.Union([Running, Restarting, CoolingDown, ShuttingDown, Terminated])
 export type SupervisorState = typeof SupervisorState.Type
 
-export const initialStateOf = (policy: SupervisionPolicy): SupervisorCore => ({
-  policy,
-  children: Arr.map(policy.childDeclarations, (declaration) => ({
-    childId: declaration.childId,
-    generation: 0,
-    status: 'starting',
-    epoch: 0,
-    consecutiveRestarts: 0,
-    probeFailures: 0,
-  })),
-  restartStamps: [],
-  nextOrdinal: 0,
-  awaiting: [],
-})
+/** Every later core comes from this one, so this is where a policy that breaks a rule is refused. */
+export const initialStateOf = (policy: SupervisionPolicy): SupervisorCore =>
+  SupervisorCore.make({
+    policy,
+    children: Arr.map(policy.childDeclarations, (declaration) => ({
+      childId: declaration.childId,
+      generation: 0,
+      status: 'starting',
+      epoch: 0,
+      consecutiveRestarts: 0,
+      probeFailures: 0,
+    })),
+    restartStamps: [],
+    nextOrdinal: 0,
+    awaiting: [],
+  })
 
 const withCore = (state: SupervisorState, core: SupervisorCore): SupervisorState =>
   Match.value(state).pipe(
