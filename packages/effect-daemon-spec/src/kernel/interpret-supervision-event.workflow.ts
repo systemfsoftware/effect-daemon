@@ -26,7 +26,8 @@ import type {
   SupervisionPolicy,
 } from './SupervisorPolicy.schema.js'
 import type { ShutdownMode } from './SupervisorPolicy.schema.js'
-import { ChildInstance, ChildStart, SupervisorCore, SupervisorState } from './SupervisorState.schema.js'
+import type { SupervisorCore } from './SupervisorState.schema.js'
+import { ChildInstance, ChildStart, HeldCore, SupervisorState } from './SupervisorState.schema.js'
 import type { FailureReport, IntensityExceededExit, RequestedExit } from './TerminationReport.schema.js'
 import { SupervisorExit, TerminationReason } from './TerminationReport.schema.js'
 
@@ -37,7 +38,7 @@ export class Stale extends Schema.TaggedClass<Stale, { readonly brand: unique sy
 }
 
 export class Continue extends Schema.TaggedClass<Continue, { readonly brand: unique symbol }>()('Continue', {
-  core: SupervisorCore,
+  core: HeldCore,
   commands: SupervisorCommands,
 }) {
   readonly [DecisionTypeId] = DecisionTypeId
@@ -45,7 +46,7 @@ export class Continue extends Schema.TaggedClass<Continue, { readonly brand: uni
 
 export class RestartChildren
   extends Schema.TaggedClass<RestartChildren, { readonly brand: unique symbol }>()('RestartChildren', {
-    core: SupervisorCore,
+    core: HeldCore,
     pending: Schema.Array(ChildStart),
     commands: SupervisorCommands,
   })
@@ -55,7 +56,7 @@ export class RestartChildren
 
 export class StartChildren
   extends Schema.TaggedClass<StartChildren, { readonly brand: unique symbol }>()('StartChildren', {
-    core: SupervisorCore,
+    core: HeldCore,
     commands: SupervisorCommands,
   })
 {
@@ -63,7 +64,7 @@ export class StartChildren
 }
 
 export class CoolDown extends Schema.TaggedClass<CoolDown, { readonly brand: unique symbol }>()('CoolDown', {
-  core: SupervisorCore,
+  core: HeldCore,
   millis: PositiveMillis,
   commands: SupervisorCommands,
 }) {
@@ -72,7 +73,7 @@ export class CoolDown extends Schema.TaggedClass<CoolDown, { readonly brand: uni
 
 export class StopChildren
   extends Schema.TaggedClass<StopChildren, { readonly brand: unique symbol }>()('StopChildren', {
-    core: SupervisorCore,
+    core: HeldCore,
     reason: TerminationReason,
     exit: SupervisorExit,
     commands: SupervisorCommands,
@@ -678,7 +679,7 @@ const shutdownOrContinue = (
   )
 const RestartedBase = Schema.TaggedStruct('Restarted', {
   outcome: Schema.Struct({
-    core: SupervisorCore,
+    core: HeldCore,
     stops: Schema.Array(StopChild),
     pending: Schema.Array(ChildStart),
     commands: SupervisorCommands,
