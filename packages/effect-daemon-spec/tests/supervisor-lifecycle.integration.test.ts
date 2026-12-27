@@ -1,6 +1,6 @@
 import { Supervisor } from '@systemfsoftware/effect-daemon-spec'
 import { Gherkin, Given, it, makeFeature, Then, When } from '@systemfsoftware/effect-gherkin-spec'
-import { Array as Arr, Effect, Match } from 'effect'
+import { Array as Arr, Effect, Exit, Match } from 'effect'
 import { fiberMediumLayer } from './__fixtures__/FiberMediumHarness.js'
 import { neverChild, settled, traceUntil } from './__fixtures__/SupervisorHarness.js'
 
@@ -178,6 +178,24 @@ Feature('Growing and shrinking a running supervision tree')
             remaining: ['d0'],
           })
         ),
+      ),
+    )
+
+    scenario(
+      'A tree whose rules contradict each other never starts',
+      Gherkin.Do.pipe(
+        Given('a supervisor that must stop with a significant child which itself never stops')(
+          'tree',
+          () =>
+            Effect.succeed(
+              Supervisor.make('contradicting-tree').pipe(
+                Supervisor.autoShutdown('any_significant'),
+                Supervisor.child('significant', neverChild, { restartType: 'permanent', significant: true }),
+              ),
+            ),
+        ),
+        When('it is started')('started', ({ tree }) => Effect.exit(tree.scoped)),
+        Then('it is refused')(({ started }, expect) => expect(started).toSatisfy(Exit.isFailure, 'the start fails')),
       ),
     )
   })
