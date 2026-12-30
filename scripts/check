@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# check [--static]: the repository's one gate. With no option it runs pnpm check:ci, the static checks over the whole
+# workspace and every package's tests; with --static it runs the formatter and the affected build, lint, typecheck,
+# type tests, API and attw tasks, reading the pull request's BASE and HEAD commits.
+set -uo pipefail
+mode="${1:-}"
+if [ "$mode" = "" ]; then
+  exec pnpm check:ci
+fi
+if [ "$mode" != "--static" ]; then
+  echo "usage: scripts/check [--static]" >&2
+  exit 2
+fi
+status=0
+dprint check || status=1
+export TURBO_SCM_BASE="${BASE:?BASE is the pull request base commit}" TURBO_SCM_HEAD="${HEAD:?HEAD is the pull request head commit}"
+pnpm exec turbo run --concurrency="${TURBO_CONCURRENCY:-50%}" --continue build lint typecheck test:types api:check attw --affected || status=1
+exit "$status"
