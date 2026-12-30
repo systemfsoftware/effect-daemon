@@ -1,13 +1,10 @@
 name: CI
 
-# One job per pull request. A pull request runs `pnpm check:static`; a Mergify queue draft (head ref
-# `mergify/merge-queue/*`) and a push to main run `pnpm check:ci`, the static checks plus the whole test suite.
-# Mergify builds its drafts as pull requests, so there is no merge_group trigger. The squash-message lint
-# and the change-intent check are steps of the same job. A newer push to a pull request cancels its older run.
 on:
   push:
-    branches: [main, beta]
+    branches: [mergify/merge-queue/**]
   pull_request:
+    types: [opened, reopened, synchronize]
   workflow_dispatch:
 
 permissions:
@@ -15,13 +12,9 @@ permissions:
 
 jobs:
   checks:
-    uses: systemfsoftware/systemfsoftware/.github/workflows/reusable-ci.yml@2d696dc8dca6bdfe13d0f1ff604cbd497dc3672a
+    uses: systemfsoftware/systemfsoftware/.github/workflows/reusable-ci.yml@dbfb4810246e886f718888230c6dd6f31b363454
     with:
       commitlint: true
       changeset: false
-      fast: |
-        s=0; dprint check || s=1
-        export TURBO_SCM_BASE="$BASE" TURBO_SCM_HEAD="$HEAD"
-        pnpm exec turbo run --concurrency=${TURBO_CONCURRENCY:-50%} --continue build lint typecheck test:types api:check attw --affected || s=1
-        exit $s
-      full: pnpm check:ci
+      fast: scripts/check --static
+      full: scripts/check
