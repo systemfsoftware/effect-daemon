@@ -12,7 +12,9 @@ queue_rules:
           - approved-reviews-by = ryanleecode
       - 'commits[*].commit_message ~= (?ms)\A(?=.*^git-subtree-dir: \S+$)(?=.*^git-subtree-split: [0-9a-f]{40}$)'
       - -linear-history
-      - check-success = checks / check
+      - or: # a failed checks / static takes the pull request out; check-failure alone also matches a cancelled run
+          - -check-failure = checks / static
+          - check-cancelled = checks / static
     merge_conditions:
       - check-success = checks / check
 
@@ -25,7 +27,9 @@ queue_rules:
       - or:
           - check-success = harness / review-gate
           - approved-reviews-by = ryanleecode
-      - check-success = checks / check
+      - or: # a failed checks / static takes the pull request out; check-failure alone also matches a cancelled run
+          - -check-failure = checks / static
+          - check-cancelled = checks / static
     merge_conditions:
       - check-success = checks / check
 
@@ -38,6 +42,8 @@ queue_rules:
           - approved-reviews-by = ryanleecode
       - "-commits[*].commit_message ~= (?m)^git-subtree-dir: \\S+$"
       - "-title ~= (?i)\\b(add|pull|update|sync|vendor|refresh|import)\\b[^.]*\\bsubtrees?\\b|\\bsubtrees?\\b[^.]*(\\badd\\b|\\bpull\\b|\\bupdate\\b|\\bsync\\b|\\bvendor\\b|\\brefresh\\b|\\bimport\\b)"
-      - check-success = checks / check
+      - or: # a failed checks / static takes the pull request out; check-failure alone also matches a cancelled run
+          - -check-failure = checks / static
+          - check-cancelled = checks / static
     merge_conditions:
       - check-success = checks / check
