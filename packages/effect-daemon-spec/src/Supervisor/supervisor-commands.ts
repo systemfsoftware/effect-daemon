@@ -418,11 +418,11 @@ export const Commands = {
     acquired: AcquiredSupervisor,
     commands: SupervisorCommands,
   ): Effect.Effect<void, never, Scope.Scope> => runBuckets(acquired, commands),
-  probeOnce: (
+  probeOnTick: (
     acquired: AcquiredSupervisor,
-    childId: ChildId,
-    generation: Generation,
-  ): Effect.Effect<void, never, Scope.Scope> => probeOnce(acquired, childId, generation),
+    event: SupervisionEvent,
+    tickMillis: number,
+  ): Effect.Effect<void, never, Scope.Scope> => probeOnTick(acquired, event, tickMillis),
   answerStale: (
     acquired: AcquiredSupervisor,
     event: SupervisionEvent,
@@ -447,17 +447,46 @@ const runBuckets = (
   )
 }
 
+/**
+ * One probe for the child whose liveness tick just elapsed. It runs beside the supervisor's
+ * loop, so a slow answer delays nobody, and an answer that takes longer than a whole tick is
+ * a failed probe, so a child that hangs its own check is not taken for a healthy one.
+ */
+const probeOnTick = (
+  acquired: AcquiredSupervisor,
+  event: SupervisionEvent,
+  tickMillis: number,
+): Effect.Effect<void, never, Scope.Scope> =>
+  Match.value(event).pipe(
+    Match.when(
+      { _tag: 'TimerElapsed', kind: 'liveness_tick', target: { _tag: 'ChildTimer' } },
+      ({ target }) =>
+        Effect.asVoid(
+          Effect.forkIn(
+            probeOnce(acquired, target.childId, target.generation, tickMillis),
+            ownerScopeOf(acquired.handle),
+          ),
+        ),
+    ),
+    Match.orElse(() => Effect.void),
+  )
+
 const probeOnce = (
   acquired: AcquiredSupervisor,
   childId: ChildId,
   generation: Generation,
-): Effect.Effect<void, never, Scope.Scope> =>
+  tickMillis: number,
+): Effect.Effect<void> =>
   Effect.gen(function*() {
     const child = yield* boundChildFor(acquired.handle, childId)
     const found = yield* knownStarted(acquired.handle, childId, generation)
     const alive = yield* Option.match(found, {
       onNone: () => Effect.succeed(false),
-      onSome: (incarnation) => child.probe(incarnation),
+      onSome: (incarnation) =>
+        Effect.timeoutOrElse(child.probe(incarnation), {
+          duration: Duration.millis(tickMillis),
+          orElse: () => Effect.succeed(false),
+        }),
     })
     yield* stampedNow(acquired.handle, probeEventOf(childId, generation, alive))
   })

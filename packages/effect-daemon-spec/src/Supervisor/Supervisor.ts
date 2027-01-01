@@ -125,7 +125,10 @@ const scopedOf = <R>(parts: SpecParts<R>): Effect.Effect<RunningSupervisor, neve
     const fiber = yield* fiberMediumOf()
     const handle = yield* RunningSupervisorHandle.make(parts.name, initial, HashMap.fromIterable(bound), context, fiber)
     const step = supervisorStepFor(Steps.runtimeOf({ handle }))
-    yield* Effect.forkIn(drainOf(handle, step), supervisorScope)
+    // What a child's start acquires is released only after the shutdown below has stopped the
+    // child: scopes close in reverse, and this one is opened before that finalizer is added.
+    const childrenScope = yield* Scope.fork(supervisorScope)
+    yield* Effect.forkIn(Effect.provideService(drainOf(handle, step), Scope.Scope, childrenScope), supervisorScope)
     yield* offerEvent(handle, { _tag: 'SupervisorStarted', at: 0 })
     yield* Effect.addFinalizer(() => Effect.catchTag(shutdown(handle), 'SupervisorTerminated', () => Effect.void))
     return handle
