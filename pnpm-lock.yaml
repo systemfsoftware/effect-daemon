@@ -165,14 +165,14 @@ settings:
 catalogs:
   default:
     '@effect/platform-node':
-      specifier: 4.2.1
-      version: 4.2.1
+      specifier: 4.2.2
+      version: 4.2.2
     '@effect/platform-node-shared':
-      specifier: 4.2.1
-      version: 4.2.1
+      specifier: 4.2.2
+      version: 4.2.2
     '@effect/sql-pglite':
-      specifier: 4.2.1
-      version: 4.2.1
+      specifier: 4.2.2
+      version: 4.2.2
     '@microsoft/api-extractor':
       specifier: ^7.60.2
       version: 7.60.2
@@ -186,8 +186,8 @@ catalogs:
       specifier: ^5.1.2
       version: 5.1.2
     effect:
-      specifier: 4.2.1
-      version: 4.2.1
+      specifier: 4.2.2
+      version: 4.2.2
     rimraf:
       specifier: ^6.1.4
       version: 6.1.4
@@ -205,11 +205,11 @@ catalogs:
       version: 5.1.2
   oxlint:
     oxlint:
-      specifier: ~1.90.0
-      version: 1.90.0
+      specifier: ~1.100.0
+      version: 1.100.0
     oxlint-tsgolint:
-      specifier: 7.0.2005
-      version: 7.0.2005
+      specifier: 7.1.2000
+      version: 7.1.2000
   stryker:
     '@systemfsoftware/stryker-ignorer-effect-schema-declarations':
       specifier: ^0.3.3
@@ -229,8 +229,8 @@ catalogs:
 
 overrides:
   '@opentelemetry/api': 1.10.0
-  '@effect/tsgo': 0.64.1
-  '@effect/opentelemetry': 4.2.1
+  '@effect/tsgo': 0.81.1
+  '@effect/opentelemetry': 4.2.2
   fast-check: ^4.11.0
   vite: ^8.4.0
   esbuild: ^0.28.2
@@ -255,14 +255,14 @@ importers:
         specifier: ^21.3.0
         version: 21.3.0
       '@effect/tsgo':
-        specifier: 0.64.1
-        version: 0.64.1
+        specifier: 0.81.1
+        version: 0.81.1
       oxlint:
         specifier: catalog:oxlint
-        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+        version: 1.100.0(oxlint-tsgolint@7.1.2000)
       oxlint-tsgolint:
         specifier: catalog:oxlint
-        version: 7.0.2005
+        version: 7.1.2000
       tstyche-typescript:
         specifier: npm:typescript@6.0.3
         version: typescript@6.0.3
@@ -277,7 +277,7 @@ importers:
     dependencies:
       '@systemfsoftware/effect-cell-types':
         specifier: ^12.2.7
-        version: 12.2.7(effect@4.2.1)
+        version: 12.2.7(effect@4.2.2)
       '@systemfsoftware/effect-daemon-conformance':
         specifier: workspace:^
         version: link:../effect-daemon-conformance
@@ -287,10 +287,10 @@ importers:
     devDependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.2.1(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))
+        version: 4.2.2(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))
       '@effect/sql-pglite':
         specifier: 'catalog:'
-        version: 4.2.1(effect@4.2.1)
+        version: 4.2.2(effect@4.2.2)
       '@microsoft/api-extractor':
         specifier: 'catalog:'
         version: 7.60.2(@types/node@26.6.11)
@@ -299,19 +299,19 @@ importers:
         version: 4.2.0
       '@systemfsoftware/conformance-spec':
         specifier: 1.1.12
-        version: 1.1.12(effect@4.2.1)
+        version: 1.1.12(effect@4.2.2)
       '@systemfsoftware/effect-gherkin-spec':
         specifier: 8.4.7
-        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-law':
         specifier: ^6.3.0
-        version: 6.3.0(effect@4.2.1)(vitest@5.1.2)
+        version: 6.3.0(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-vite':
         specifier: ^4.0.1
-        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2))(effect@4.2.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       '@systemfsoftware/oxlint-config-recommended':
         specifier: ^6.0.1
-        version: 6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
+        version: 6.0.1(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
       '@systemfsoftware/tsconfig':
         specifier: ^2.3.2
         version: 2.3.2
@@ -320,7 +320,7 @@ importers:
         version: 0.2.4(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(tsdown@0.23.8(typescript@7.0.2))
       '@systemfsoftware/vitest':
         specifier: 4.4.4
-        version: 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+        version: 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
       '@systemfsoftware/vitest-config':
         specifier: ^0.2.4
         version: 0.2.4(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
@@ -329,10 +329,10 @@ importers:
         version: 26.6.11
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
       oxlint:
         specifier: catalog:oxlint
-        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+        version: 1.100.0(oxlint-tsgolint@7.1.2000)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.4
@@ -350,7 +350,7 @@ importers:
     dependencies:
       '@systemfsoftware/effect-cell-types':
         specifier: ^12.2.7
-        version: 12.2.7(effect@4.2.1)
+        version: 12.2.7(effect@4.2.2)
       '@systemfsoftware/effect-daemon-spec':
         specifier: workspace:^
         version: link:../effect-daemon-spec
@@ -363,22 +363,22 @@ importers:
         version: 4.2.0
       '@systemfsoftware/conformance-spec':
         specifier: 1.1.12
-        version: 1.1.12(effect@4.2.1)
+        version: 1.1.12(effect@4.2.2)
       '@systemfsoftware/effect-gherkin-spec':
         specifier: 8.4.7
-        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-law':
         specifier: ^6.3.0
-        version: 6.3.0(effect@4.2.1)(vitest@5.1.2)
+        version: 6.3.0(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-vite':
         specifier: ^4.0.1
-        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2))(effect@4.2.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       '@systemfsoftware/oxlint-config-recommended':
         specifier: ^6.0.1
-        version: 6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
+        version: 6.0.1(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
       '@systemfsoftware/stryker-config':
         specifier: ^0.3.3
-        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
+        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
       '@systemfsoftware/stryker-ignorer-effect-schema-declarations':
         specifier: catalog:stryker
         version: 0.3.3(rolldown@1.3.4)
@@ -387,13 +387,13 @@ importers:
         version: 0.1.5(rolldown@1.3.4)
       '@systemfsoftware/stryker-js':
         specifier: catalog:stryker
-        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
+        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/stryker-js-typescript-checker':
         specifier: catalog:stryker
-        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(rolldown@1.3.4)(supports-color@8.1.1)
+        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(rolldown@1.3.4)(supports-color@8.1.1)
       '@systemfsoftware/stryker-js-vitest-runner':
         specifier: catalog:stryker
-        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)
+        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/tsconfig':
         specifier: ^2.3.2
         version: 2.3.2
@@ -402,7 +402,7 @@ importers:
         version: 0.2.4(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(tsdown@0.23.8(typescript@7.0.2))
       '@systemfsoftware/vitest':
         specifier: 4.4.4
-        version: 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+        version: 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
       '@systemfsoftware/vitest-config':
         specifier: ^0.2.4
         version: 0.2.4(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
@@ -411,10 +411,10 @@ importers:
         version: 26.6.11
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
       oxlint:
         specifier: catalog:oxlint
-        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+        version: 1.100.0(oxlint-tsgolint@7.1.2000)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.4
@@ -432,7 +432,7 @@ importers:
     dependencies:
       '@systemfsoftware/effect-cell-types':
         specifier: ^12.2.7
-        version: 12.2.7(effect@4.2.1)
+        version: 12.2.7(effect@4.2.2)
       '@systemfsoftware/effect-daemon-conformance':
         specifier: workspace:^
         version: link:../effect-daemon-conformance
@@ -442,7 +442,7 @@ importers:
     devDependencies:
       '@effect/platform-node-shared':
         specifier: 'catalog:'
-        version: 4.2.1(effect@4.2.1)
+        version: 4.2.2(effect@4.2.2)
       '@microsoft/api-extractor':
         specifier: 'catalog:'
         version: 7.60.2(@types/node@26.6.11)
@@ -451,22 +451,22 @@ importers:
         version: 4.2.0
       '@systemfsoftware/conformance-spec':
         specifier: 1.1.12
-        version: 1.1.12(effect@4.2.1)
+        version: 1.1.12(effect@4.2.2)
       '@systemfsoftware/effect-gherkin-spec':
         specifier: 8.4.7
-        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-law':
         specifier: ^6.3.0
-        version: 6.3.0(effect@4.2.1)(vitest@5.1.2)
+        version: 6.3.0(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-vite':
         specifier: ^4.0.1
-        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2))(effect@4.2.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       '@systemfsoftware/oxlint-config-recommended':
         specifier: ^6.0.1
-        version: 6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
+        version: 6.0.1(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
       '@systemfsoftware/stryker-config':
         specifier: ^0.3.3
-        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
+        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
       '@systemfsoftware/stryker-ignorer-effect-schema-declarations':
         specifier: catalog:stryker
         version: 0.3.3(rolldown@1.3.4)
@@ -475,13 +475,13 @@ importers:
         version: 0.1.5(rolldown@1.3.4)
       '@systemfsoftware/stryker-js':
         specifier: catalog:stryker
-        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
+        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/stryker-js-typescript-checker':
         specifier: catalog:stryker
-        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(rolldown@1.3.4)(supports-color@8.1.1)
+        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(rolldown@1.3.4)(supports-color@8.1.1)
       '@systemfsoftware/stryker-js-vitest-runner':
         specifier: catalog:stryker
-        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)
+        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/tsconfig':
         specifier: ^2.3.2
         version: 2.3.2
@@ -490,7 +490,7 @@ importers:
         version: 0.2.4(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(tsdown@0.23.8(typescript@7.0.2))
       '@systemfsoftware/vitest':
         specifier: 4.4.4
-        version: 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+        version: 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
       '@systemfsoftware/vitest-config':
         specifier: ^0.2.4
         version: 0.2.4(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
@@ -499,10 +499,10 @@ importers:
         version: 26.6.11
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
       oxlint:
         specifier: catalog:oxlint
-        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+        version: 1.100.0(oxlint-tsgolint@7.1.2000)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.4
@@ -520,10 +520,10 @@ importers:
     dependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.2.1(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))
+        version: 4.2.2(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))
       '@systemfsoftware/effect-cell-types':
         specifier: ^12.2.7
-        version: 12.2.7(effect@4.2.1)
+        version: 12.2.7(effect@4.2.2)
       '@systemfsoftware/effect-daemon-conformance':
         specifier: workspace:^
         version: link:../effect-daemon-conformance
@@ -532,7 +532,7 @@ importers:
         version: link:../effect-daemon-spec
       '@systemfsoftware/effect-readiness':
         specifier: ^1.1.4
-        version: 1.1.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(typescript@7.0.2)
+        version: 1.1.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(typescript@7.0.2)
     devDependencies:
       '@microsoft/api-extractor':
         specifier: 'catalog:'
@@ -542,22 +542,22 @@ importers:
         version: 4.2.0
       '@systemfsoftware/conformance-spec':
         specifier: 1.1.12
-        version: 1.1.12(effect@4.2.1)
+        version: 1.1.12(effect@4.2.2)
       '@systemfsoftware/effect-gherkin-spec':
         specifier: 8.4.7
-        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-law':
         specifier: ^6.3.0
-        version: 6.3.0(effect@4.2.1)(vitest@5.1.2)
+        version: 6.3.0(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-vite':
         specifier: ^4.0.1
-        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2))(effect@4.2.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       '@systemfsoftware/oxlint-config-recommended':
         specifier: ^6.0.1
-        version: 6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
+        version: 6.0.1(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
       '@systemfsoftware/stryker-config':
         specifier: ^0.3.3
-        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
+        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
       '@systemfsoftware/stryker-ignorer-effect-schema-declarations':
         specifier: catalog:stryker
         version: 0.3.3(rolldown@1.3.4)
@@ -566,13 +566,13 @@ importers:
         version: 0.1.5(rolldown@1.3.4)
       '@systemfsoftware/stryker-js':
         specifier: catalog:stryker
-        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
+        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/stryker-js-typescript-checker':
         specifier: catalog:stryker
-        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(rolldown@1.3.4)(supports-color@8.1.1)
+        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(rolldown@1.3.4)(supports-color@8.1.1)
       '@systemfsoftware/stryker-js-vitest-runner':
         specifier: catalog:stryker
-        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)
+        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/tsconfig':
         specifier: ^2.3.2
         version: 2.3.2
@@ -581,7 +581,7 @@ importers:
         version: 0.2.4(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(tsdown@0.23.8(typescript@7.0.2))
       '@systemfsoftware/vitest':
         specifier: 4.4.4
-        version: 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+        version: 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
       '@systemfsoftware/vitest-config':
         specifier: ^0.2.4
         version: 0.2.4(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
@@ -590,10 +590,10 @@ importers:
         version: 26.6.11
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
       oxlint:
         specifier: catalog:oxlint
-        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+        version: 1.100.0(oxlint-tsgolint@7.1.2000)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.4
@@ -611,7 +611,7 @@ importers:
     dependencies:
       '@systemfsoftware/effect-cell-types':
         specifier: ^12.2.7
-        version: 12.2.7(effect@4.2.1)
+        version: 12.2.7(effect@4.2.2)
     devDependencies:
       '@microsoft/api-extractor':
         specifier: ^7.60.2
@@ -621,25 +621,25 @@ importers:
         version: 4.2.0
       '@systemfsoftware/conformance-spec':
         specifier: 1.1.12
-        version: 1.1.12(effect@4.2.1)
+        version: 1.1.12(effect@4.2.2)
       '@systemfsoftware/effect-gherkin-spec':
         specifier: 8.4.7
-        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-law':
         specifier: ^6.3.0
-        version: 6.3.0(effect@4.2.1)(vitest@5.1.2)
+        version: 6.3.0(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/effect-schema-vite':
         specifier: ^4.0.1
-        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2))(effect@4.2.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
       '@systemfsoftware/effect-spec-runtime':
         specifier: 1.4.7
-        version: 1.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+        version: 1.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
       '@systemfsoftware/oxlint-config-recommended':
         specifier: ^6.0.1
-        version: 6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
+        version: 6.0.1(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
       '@systemfsoftware/stryker-config':
         specifier: ^0.3.3
-        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
+        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
       '@systemfsoftware/stryker-ignorer-effect-schema-declarations':
         specifier: catalog:stryker
         version: 0.3.3(rolldown@1.3.4)
@@ -648,13 +648,13 @@ importers:
         version: 0.1.5(rolldown@1.3.4)
       '@systemfsoftware/stryker-js':
         specifier: catalog:stryker
-        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
+        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/stryker-js-typescript-checker':
         specifier: catalog:stryker
-        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(rolldown@1.3.4)(supports-color@8.1.1)
+        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(rolldown@1.3.4)(supports-color@8.1.1)
       '@systemfsoftware/stryker-js-vitest-runner':
         specifier: catalog:stryker
-        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)
+        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(supports-color@8.1.1)(vitest@5.1.2)
       '@systemfsoftware/tsconfig':
         specifier: ^2.3.2
         version: 2.3.2
@@ -663,7 +663,7 @@ importers:
         version: 0.2.4(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(tsdown@0.23.8(typescript@7.0.2))
       '@systemfsoftware/vitest':
         specifier: 4.4.4
-        version: 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+        version: 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
       '@systemfsoftware/vitest-config':
         specifier: ^0.2.4
         version: 0.2.4(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
@@ -675,13 +675,13 @@ importers:
         version: 5.1.2(vitest@5.1.2)
       effect:
         specifier: 'catalog:'
-        version: 4.2.1
+        version: 4.2.2
       fast-check:
         specifier: ^4.11.0
         version: 4.11.0
       oxlint:
         specifier: catalog:oxlint
-        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+        version: 1.100.0(oxlint-tsgolint@7.1.2000)
       rimraf:
         specifier: 'catalog:'
         version: 6.1.4
@@ -810,8 +810,8 @@ packages:
     resolution: {integrity: sha512-mHyyEL0eIEqJ6+aF24+AdZRo4bu4W5GdUiCiCx5X7kfDY51ye8GQJ264uOINObrRSKxtSRCOWPpl9hbOy4UzxQ==}
     engines: {node: '>=22'}
 
-  '@effect/opentelemetry@4.2.1':
-    resolution: {integrity: sha512-BGFDMK3qyHrmnWhxMsE/+96ugBVYXHTUCITF5EE2FZgSb6lHMoDN2PNTGJ5EJ6xdVVIi4dIYlxhgeAEZ5RbXdA==}
+  '@effect/opentelemetry@4.2.2':
+    resolution: {integrity: sha512-sF18kfGI5xW5gsLW4Q/344crI9+hlHVdfLQGrlMgLIPCtZW17Rc/iMHem1ubwJZeHsXDkJJsVLipZeVqwmU1ag==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
       '@opentelemetry/api': 1.10.0
@@ -820,7 +820,7 @@ packages:
       '@opentelemetry/sdk-metrics': '>=3.0.0 <4.0.0'
       '@opentelemetry/sdk-trace': '>=3.0.0 <4.0.0'
       '@opentelemetry/semantic-conventions': '>=1.33.0 <2.0.0'
-      effect: ^4.2.1
+      effect: ^4.2.2
     peerDependenciesMeta:
       '@opentelemetry/api':
         optional: true
@@ -845,11 +845,11 @@ packages:
     peerDependencies:
       effect: ^4.1.4
 
-  '@effect/platform-node-shared@4.2.1':
-    resolution: {integrity: sha512-c2dtjIuXQZ9O5NfizsFnV5ecIDGx/AekcS8dMXT1WVAf+hreBypVyYnpWYjkKqCxaJUqBfFkByJWsm8yruzsMQ==}
+  '@effect/platform-node-shared@4.2.2':
+    resolution: {integrity: sha512-Q61yhwkWlxfDVQnkl32talb9ZXkeE+Y9TL3l/3iOrpeaSyAz+s2m3HBKlcj9dREdtcaXc4C2IXmWpWkXw3HC5A==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.2.1
+      effect: ^4.2.2
 
   '@effect/platform-node@4.1.2':
     resolution: {integrity: sha512-ye0UjxORdd5Qu3paZ1LljgGOALWHt7muP9VTpjUSCNfcesiB/Hm7wPJIvZeu4gnwpTe5BtEnO1VHngWqjJp8mA==}
@@ -865,55 +865,55 @@ packages:
       effect: ^4.1.4
       redis: '>=5.1.0 <7.0.0'
 
-  '@effect/platform-node@4.2.1':
-    resolution: {integrity: sha512-CnhbuIoM8oxEzgsRznv7cCyaQtN8XBMoDuUtd7z/V759GlJOBZccu6L84Su5LQb+i1ywoZQ+K2laF8ZX9v7rHQ==}
+  '@effect/platform-node@4.2.2':
+    resolution: {integrity: sha512-oZq3tVjlIdZrpBq7ZJs1t/HJwCXRqEWb9p3RI1rfNMiWCmiaohq2hSmXmTo3YxmvfFPfBWteCaJccdRuFJ86mQ==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.2.1
+      effect: ^4.2.2
       redis: '>=5.1.0 <7.0.0'
 
-  '@effect/sql-pglite@4.2.1':
-    resolution: {integrity: sha512-fTu3vACVpUD+sprnbaH25GfuBrcc7Nyb1RiB+bKswGJOLOwstsVKO0eIuZ4nC72DprO39VS1A0T3aJPl0MDZuQ==}
+  '@effect/sql-pglite@4.2.2':
+    resolution: {integrity: sha512-YDRsJUD9eMs667rNYYCSXALqOKgmjbp0a8ba6tHPd+KPD9tKjPq2P95kGb6zYeqEoZdrx7G3i6q7r1Vkn8HAbQ==}
     peerDependencies:
-      effect: ^4.2.1
+      effect: ^4.2.2
 
-  '@effect/tsgo-darwin-arm64@0.64.1':
-    resolution: {integrity: sha512-/T4E1JzKiCaXL1dNyNDB2K+7Wot35Pt+FttrrQ5XV5W2p6A62FhCzpZvPaNZ/NQvT/Ldw6wNMtprivpE0mKTdQ==}
+  '@effect/tsgo-darwin-arm64@0.81.1':
+    resolution: {integrity: sha512-3//AmvDIvOy7wTF3/j2b7X+yTKbynkiZ/FT0CJ+YMtqRFbKtTzg0/y+yEeoy7xiho57+3j/U6ILJUCmf7wd/gw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@effect/tsgo-darwin-x64@0.64.1':
-    resolution: {integrity: sha512-K6GwVVbudxEG3vuf3x4ooAsL667T/uf5XQXNkKzlxNDqHv6i/h8eRIArRk0flV1Z1H97YQmHTryoeffjKAgbAQ==}
+  '@effect/tsgo-darwin-x64@0.81.1':
+    resolution: {integrity: sha512-gaUgw+QcK51ZgeWiOPLzC+sgLgPA7JK1nX6GKEE60nSJnAsgcxv8DZT/CIj+dyRY6djPHsJLwdAxv18IFEHBDg==}
     cpu: [x64]
     os: [darwin]
 
-  '@effect/tsgo-linux-arm64@0.64.1':
-    resolution: {integrity: sha512-sVmjJzl1aqliVkHkBhgZgQMrxI2eaD2IFYXaz4FWVgOOENqE92xBEJrpnwhsKVEwxMZCDoEG6yEHZQJ2m4vGmw==}
+  '@effect/tsgo-linux-arm64@0.81.1':
+    resolution: {integrity: sha512-mpJSmfJpQfm/NUCSdEtAbQLi0+lxeMQNDzvt+U9UY99LXHBR++ABmTh80/RiSgnSlXLiGq4I9znbmAMiS+OpIQ==}
     cpu: [arm64]
     os: [linux]
 
-  '@effect/tsgo-linux-arm@0.64.1':
-    resolution: {integrity: sha512-DKpAPkIEm1avo0II4wdpkzQXyHYRDYoVbTBs/2KROnKtT20ZVJHLJUAlfEbHZjFi5nhg1s8UgeUNPsR1kamNJA==}
+  '@effect/tsgo-linux-arm@0.81.1':
+    resolution: {integrity: sha512-S8ZUd5RnsghA9RJRTr8Po5+Vk9lea5oCnlCDLMiOCBt8QqOhbQU0tL67oOxT9q/DQQdi66cq93Sa3H1S5iza7Q==}
     cpu: [arm]
     os: [linux]
 
-  '@effect/tsgo-linux-x64@0.64.1':
-    resolution: {integrity: sha512-mHSsYFFgEsOiGo2E/G0T0kKmphb88oJZnJMx8IaO0/wVIdEAUKIMN30o13cC9gXJpeCrNox6ZilrzFOA+VllFg==}
+  '@effect/tsgo-linux-x64@0.81.1':
+    resolution: {integrity: sha512-q0ofrSRf4rV/fux5/lR6gCboCFXyrfjb8nRmfMdHgzNCONNcobQRxaP0qnK4kdrgWloEl629Emvdit5PJ8InMg==}
     cpu: [x64]
     os: [linux]
 
-  '@effect/tsgo-win32-arm64@0.64.1':
-    resolution: {integrity: sha512-Av6WBMiQIu1jyKgU8Cy8fLOnKBvJAk94Hb2vpFzgwRNItFgC9cFUhvUGa+QVZRx60xwx0cWBs4HpEDXpFuqNyA==}
+  '@effect/tsgo-win32-arm64@0.81.1':
+    resolution: {integrity: sha512-jmka19dbc+yZacg4CobxPdGpMCDM2HnQc8frNzj2d61iwgxmBhdOafWz0May802oczJNxPrd/rTLd+R4EuXlJw==}
     cpu: [arm64]
     os: [win32]
 
-  '@effect/tsgo-win32-x64@0.64.1':
-    resolution: {integrity: sha512-fDozqyqyT15T/RcGswIqr8yVOMDhAAnsDZ8o0UP2OAaXzIf5lO6SvUbS+A5A0KE0ddCCBYWPF/8Rw1N9y7sVNQ==}
+  '@effect/tsgo-win32-x64@0.81.1':
+    resolution: {integrity: sha512-Ttgzox9elR5fPttgegrxMvXCnjlEWWAL2L0dapfaLwFfVSwNHlC6/Ma5fVyFbXrjKsAl94O3JJRMgv9GMm7qhg==}
     cpu: [x64]
     os: [win32]
 
-  '@effect/tsgo@0.64.1':
-    resolution: {integrity: sha512-MtBw+qO1IJdZklc80rBXIMgAZBmNTH1NeEHgJu5LiCFocDR0X56cFYUyKItYY7+D9ROzNIS3bD/sL1Tku6mMpQ==}
+  '@effect/tsgo@0.81.1':
+    resolution: {integrity: sha512-liAZwhn4FL0bZhk1okjYGDxD37Wl1iZwdH+z/7F1PMwqOTW+CkRP1My5/5sDs5OwNLYJa2oSPemOQJSxVIgH4Q==}
     hasBin: true
 
   '@electric-sql/pglite@0.5.17':
@@ -1559,38 +1559,38 @@ packages:
   '@oxc-project/types@0.163.0':
     resolution: {integrity: sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w==}
 
-  '@oxlint-tsgolint/darwin-arm64@7.0.2005':
-    resolution: {integrity: sha512-VqDZxcZVjlonNLuuvraVNgDQt+1ndwa4yJo8OqsK4HYh/61ba9IlMStCVfi/aaIqRoDhNbAKC8gdcTrXqnb+Ug==}
+  '@oxlint-tsgolint/darwin-arm64@7.1.2000':
+    resolution: {integrity: sha512-9HsBJhnfuM/om/Dv6Slh1YQI0zNQ5JWEMqyD3/FhhefyCJRgY6UM1mYy1yRU27nE14ZGtkEN3dA8aRSRjYcikw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@oxlint-tsgolint/darwin-x64@7.0.2005':
-    resolution: {integrity: sha512-4kUfLRNYoVpv0Tm3jPYrvxyfOc/LmdvFC3pKZ4tL6K7lA7K/VS81SAtmxRzbYXYSyb3SBWhwsuX+df4neqzxxA==}
+  '@oxlint-tsgolint/darwin-x64@7.1.2000':
+    resolution: {integrity: sha512-58476Lr32QKcKsp1RfkpGaph+O0j71U6N4eyyzc+KaaZmIE5sXIoxbXvSPAACwzbGCiTop8BMWB0rLGUNruQZQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@oxlint-tsgolint/linux-arm64@7.0.2005':
-    resolution: {integrity: sha512-rhUNcPsBlKvhXtrbhbBUidtRBRdJ8fbEHN9H5Q5N59gby18ruGuDA7KUxl7oRnUzp797uykYQhkBDm+0KpfK/Q==}
+  '@oxlint-tsgolint/linux-arm64@7.1.2000':
+    resolution: {integrity: sha512-JD1BQfmd3ENjR941i+C++xlpESnqh8XbIG1xODNrFapvuoH7ve4RR0xd07S5msWEiVZ9Y+mFtpGqxDhxWlky5A==}
     cpu: [arm64]
     os: [linux]
 
-  '@oxlint-tsgolint/linux-x64@7.0.2005':
-    resolution: {integrity: sha512-tKs9yinDQZOHygM0e8EJnjTU3mzJtdfkOZP6Udu82iLMePUSHOhTJ9zzU/mSd1hQxURI4LTRRiFhfzC+PzwdNA==}
+  '@oxlint-tsgolint/linux-x64@7.1.2000':
+    resolution: {integrity: sha512-9UkgNpSSmm4QxRWagynzpqqpsECyG7o2JzyR6185rXmaOZgDIRr4/TIM9s2K1mcmWut4YWJso/fnQibK1XHQKw==}
     cpu: [x64]
     os: [linux]
 
-  '@oxlint-tsgolint/win32-arm64@7.0.2005':
-    resolution: {integrity: sha512-VYPnu1gjfbSv+ROhuyNfMs382D4zQU2ZRc8Uc3nuEZo1k2kf+1KfTrg4hrlWh73h9GI+dUWyo+DYCQzUBlPwcQ==}
+  '@oxlint-tsgolint/win32-arm64@7.1.2000':
+    resolution: {integrity: sha512-H/lFX0I2LQCD1iZpiaInQb6PYwKa/Lk3S5BooIsKXPoSPXKMrFR1C5skVmkuuM9IHRTpQQoFuYFaUzhW2a/2RQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@oxlint-tsgolint/win32-x64@7.0.2005':
-    resolution: {integrity: sha512-ekU89cTGy9fpQzuvxIsFHrnoP8XoFjGIRgPEW6eqgY2NYjGy9pwpjF79o04WXRMJFKRrcaVqkZXUUBdLsqpQDw==}
+  '@oxlint-tsgolint/win32-x64@7.1.2000':
+    resolution: {integrity: sha512-r2LT/VkIZfahOqWRxQUg1/Lfx0qtGDE4Ea05GaXSIcNuBOBgTVNeRd7c1agiUOLE5ej3sVMdL6jbbaIu503CLw==}
     cpu: [x64]
     os: [win32]
 
-  '@oxlint/binding-android-arm-eabi@1.90.0':
-    resolution: {integrity: sha512-sgfalb1HuxYjiAa4wESZ626z1FGusqNcXYHyB5oIOEprS2sbPg0UYEfo83uF1GNG70DIfZxHkXuE6KFrlSdn8Q==}
+  '@oxlint/binding-android-arm-eabi@1.100.0':
+    resolution: {integrity: sha512-YGqFOt8pmJcA1s786dJQ2Q6qZJnhFMdyXHIePibyTOyLiGAVau7vZCmXYPi/OUP/hVb3dOYB0OYZgfjOWFL2Wg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [android]
@@ -1601,8 +1601,8 @@ packages:
     cpu: [arm]
     os: [android]
 
-  '@oxlint/binding-android-arm64@1.90.0':
-    resolution: {integrity: sha512-RcKhz1ETMq+fazE9TKS2+5NIRGwigm/nW8egqF0LI+A8Yw2iW5r0E/C3XAPRiwIm/vcPiutIRIa6IQCIKhZsTQ==}
+  '@oxlint/binding-android-arm64@1.100.0':
+    resolution: {integrity: sha512-3G3R4tuXuf40g/EvwJoUNAsoWZg5aPxu3s3WT9bskipjXCPyKvXgjH3QKJY5S9nW/CekHStIswTBjRwEKANsTA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [android]
@@ -1613,8 +1613,8 @@ packages:
     cpu: [arm64]
     os: [android]
 
-  '@oxlint/binding-darwin-arm64@1.90.0':
-    resolution: {integrity: sha512-PSrxMvP6mx+p1karZcUxLdy9lpaP+JWQPti4al9FgTaPhxE+pT/BjhGExloVVSWgZgIfOlLOjVyyq8BXlodhLQ==}
+  '@oxlint/binding-darwin-arm64@1.100.0':
+    resolution: {integrity: sha512-mvGRsD//gHfd2dm+OVzg2AwkIZ9vALyvuILlEq/0ffarsabUt8KjeRhIBlhUcreeDUHD2huc6/34o3bnttB0/g==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [darwin]
@@ -1625,8 +1625,8 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@oxlint/binding-darwin-x64@1.90.0':
-    resolution: {integrity: sha512-OLbU9qsrV2Q8QxT2OEzOPdO8zCCpyI8qB+hDI8yr6RsYELtkf0FAZhJdfjM/RnLHKzt44HWwAPnk92vBtKofvw==}
+  '@oxlint/binding-darwin-x64@1.100.0':
+    resolution: {integrity: sha512-J99xY4p1P3f+wAMsHOjqk6EBl+RBkG7kxjBiHNZNFzUMpowOmayjy3+mPbDFQwegv5qf1dAyANcfyQXIB5XnvQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [darwin]
@@ -1637,8 +1637,8 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@oxlint/binding-freebsd-x64@1.90.0':
-    resolution: {integrity: sha512-fBA4pWyVDARmNucQqpyFuPC49xYf1r+sX7dxPL5fNPQrSMLum39Sn56tZ9JPleWC7FzLPwSQ7plYYfirYBHF8A==}
+  '@oxlint/binding-freebsd-x64@1.100.0':
+    resolution: {integrity: sha512-sSUqSXzBAU3m3QMye2eT04kUaW+QLjPd8JEo5XJEeKLD93JMHLgclBYnxHdi8ZD5i6wv10H52e1GX4Ba2jmPrA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [freebsd]
@@ -1649,8 +1649,8 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
-  '@oxlint/binding-linux-arm-gnueabihf@1.90.0':
-    resolution: {integrity: sha512-zhxH78eP2nR6/pGdhBc7MIfjhhcgATeu8fkmkFJbuzfk6Cj0FzBxyEhL85yDqrCybjx+G2YDzZGsxIO9kvO4Iw==}
+  '@oxlint/binding-linux-arm-gnueabihf@1.100.0':
+    resolution: {integrity: sha512-F5VBHH811BMY+RoppK5Htr9QAQBm3njRNyEdXZj2PtlbeaqLI6USGsiS3ZWQcdXciS6Hj+SCp01BvElF1GAblA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
@@ -1661,8 +1661,8 @@ packages:
     cpu: [arm]
     os: [linux]
 
-  '@oxlint/binding-linux-arm-musleabihf@1.90.0':
-    resolution: {integrity: sha512-MvYmpHyJqUJjEvkZbJHdwfdL45cGn8EVBkYmoXFiaYFW9suoD3dbJl5mBdpy0DVgdjlyddmldbRtk3cCgETadQ==}
+  '@oxlint/binding-linux-arm-musleabihf@1.100.0':
+    resolution: {integrity: sha512-eF5bNPLJtDuS7xmUXmlz8L5MVGEb3eqSc5OrPhWNHtO/TH/q+eqtGBmnwKMynqY378vcD1r25hjtF69no23drg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm]
     os: [linux]
@@ -1673,8 +1673,8 @@ packages:
     cpu: [arm]
     os: [linux]
 
-  '@oxlint/binding-linux-arm64-gnu@1.90.0':
-    resolution: {integrity: sha512-L13Sy+Kg0nZhwTsToniqjUFPA2TuM6962qCZ5Wp5KeB517Tw7ApdLTTtlb+bF86fcZZa2EtvCVvAJxk4Dya/MQ==}
+  '@oxlint/binding-linux-arm64-gnu@1.100.0':
+    resolution: {integrity: sha512-k+y6SVvT5LyxExAWeGCVOTwESwchMnOUnHIv4wOMJD/kZVUYe7xF5Sv4aLR+isRM+vtsHwL+eMJcrvlx2ewjWg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
@@ -1687,8 +1687,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxlint/binding-linux-arm64-musl@1.90.0':
-    resolution: {integrity: sha512-wFDdZWGpzIPFdJFjSLWnKB0TGzFriTKUIrl04iMqMyM9BBIJTuerfCHYa0WpDSjr5x3lcW/CHLyacSt886WpGg==}
+  '@oxlint/binding-linux-arm64-musl@1.100.0':
+    resolution: {integrity: sha512-FnAebw9shSHtKdVs64SIRFbmdWGuPS1zTWq4ychp+vE059MWWXdg4Giq5QsZqwUofDkhLmNZ2wSQCaA2JUrLHA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [linux]
@@ -1701,8 +1701,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@oxlint/binding-linux-ppc64-gnu@1.90.0':
-    resolution: {integrity: sha512-FRywfn+MoKn8xpBSzgNwNVliSKRI2QXkxi/iF7o6FEQs8Bh8z2RpVTaFAcO3pchXjvB2eGNFIoLLQABIQ+u7VA==}
+  '@oxlint/binding-linux-ppc64-gnu@1.100.0':
+    resolution: {integrity: sha512-zLtRhW6JzjrLB7jHm2vf/+jj/7oEQZ8CP86fR5zBzB97Nwir50pVEJ2nMQvX8NFRmA2kSYeWGBzMe9n/ltg/ug==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ppc64]
     os: [linux]
@@ -1715,8 +1715,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxlint/binding-linux-riscv64-gnu@1.90.0':
-    resolution: {integrity: sha512-IS2PaUgpc/qeLADTyhUNmdx3x4ijs9pjJdPKBYHaT+mAE7k3FsjnHPTjhpsak1b++h6CIPhv6WX9Z+y7Pw0voQ==}
+  '@oxlint/binding-linux-riscv64-gnu@1.100.0':
+    resolution: {integrity: sha512-rZnHhBPJfjsk6XMUav1wyBcq6gwVpqKP0RoGRLHKbICIyfPWfsxQ2ed0Qf96M23wwRKTN14KqqEci0kFvu/H8Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
@@ -1729,8 +1729,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxlint/binding-linux-riscv64-musl@1.90.0':
-    resolution: {integrity: sha512-s7JFKRkGS8O7i2ZVODfuO++NC7sH6HDqpMn8lYxw91w0SXJOxnAVjQ8utvmDwLMMT0jaSkuOKuUYJDGDtu4sHQ==}
+  '@oxlint/binding-linux-riscv64-musl@1.100.0':
+    resolution: {integrity: sha512-L3C2YfQhCqLHMvAUiv5TyI2m0UGmusINkMI43bD5QlZR6HWMb7PPSz8DZx23jRBtXG9xgJ4ZYaOkDkyEifI2QA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [riscv64]
     os: [linux]
@@ -1743,8 +1743,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@oxlint/binding-linux-s390x-gnu@1.90.0':
-    resolution: {integrity: sha512-b0GxrOQr5VONCkd7KLSqmP6b6nqZuTpuS8QPQHzltmqdXP5bY0Jl0CZ0QmlCTrS3ExaLYbioFYOARzNbYvcApQ==}
+  '@oxlint/binding-linux-s390x-gnu@1.100.0':
+    resolution: {integrity: sha512-0r0Jy8nKT2gQpDetALJgHEaCsYtgVqCOWO+UhuAkYqkmp/saR7guB+sHLYEURlGtMN2csH46dDliHVQ/jPxY5w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [s390x]
     os: [linux]
@@ -1757,8 +1757,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxlint/binding-linux-x64-gnu@1.90.0':
-    resolution: {integrity: sha512-iaJeShJtgUp8rZbt9YUdTAGOpmX5KogCLba17Jp1tWdJ3F4M3D2g2TKUyI1FMTHxKH9NNHuQcuC2kZRg6IV7yQ==}
+  '@oxlint/binding-linux-x64-gnu@1.100.0':
+    resolution: {integrity: sha512-N7f+W9ZaMYWieMmddqb5jexOiJMgS+tiroCaQq6JjlIDHFsjJp6C+EKpi4pDj6qnxcLr7rDw7sE0wQL1b2m+tg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
@@ -1771,8 +1771,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxlint/binding-linux-x64-musl@1.90.0':
-    resolution: {integrity: sha512-/aZoXnL5WBLCXuzfHqvEFXcm4iwYmr/cYByHDTXzLFzJdE5DC7bm6phpWqHv6BeqpVgY9IpBAxGDv2WEkl5JCg==}
+  '@oxlint/binding-linux-x64-musl@1.100.0':
+    resolution: {integrity: sha512-hAMSud8Z/IvXs6h41x3L6lMJ5aQD53gMzejEOzBjBVOBr4nlffoQv9d9ofX86GD55McnZBZWP66o34h007HF7w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [linux]
@@ -1785,8 +1785,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@oxlint/binding-openharmony-arm64@1.90.0':
-    resolution: {integrity: sha512-SMhk7ozwoxYDKfYqGZCQEfULOKDneF9uhaoIf2neoDLWvNtjY9yVeL7YHmE5L9WdKvMpWNwwZxhenxBu6AgfOg==}
+  '@oxlint/binding-openharmony-arm64@1.100.0':
+    resolution: {integrity: sha512-jrkBVDVyxZdzQiCuO4nEWyM9QCB5/g55om4BawmkLCPElW5AMGlQLaXadrTXWZmaBH2JqJUbIuHc/Mzj1tT7JQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
@@ -1797,8 +1797,8 @@ packages:
     cpu: [arm64]
     os: [openharmony]
 
-  '@oxlint/binding-win32-arm64-msvc@1.90.0':
-    resolution: {integrity: sha512-KBvR3A9fO7fCi2vCP8ifWvlia7tGEQV9NaYh+IGwa/7Groy48Mt/UaYqMK9/zOtAWl20BUCf6RPqzJ32fRw33Q==}
+  '@oxlint/binding-win32-arm64-msvc@1.100.0':
+    resolution: {integrity: sha512-7y+X2ls5l5vvtQFUkXCD46YS1vtfmi/jLqE85Dqf5dW9VirO93CHmNcqSE8GZhaJSIoynnxseUz7TvK1gNus0Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [win32]
@@ -1809,8 +1809,8 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  '@oxlint/binding-win32-ia32-msvc@1.90.0':
-    resolution: {integrity: sha512-+x42rDHQGbTCuT3EzpWAzhP3NoVPE/cJsG4gnrakOSg0olV+GCdMpPU23Nvrl3zZMnXxFZdTtDv4D3SuaA5ZeQ==}
+  '@oxlint/binding-win32-ia32-msvc@1.100.0':
+    resolution: {integrity: sha512-qHtrj8M+hks0YBSsow8SUM/Tz3OXdPwsR7WQbKaf2t37r6oVZsoHYj/UIevLeHc7JfGzsL2YLibh+k0idgbb6A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [ia32]
     os: [win32]
@@ -1821,8 +1821,8 @@ packages:
     cpu: [ia32]
     os: [win32]
 
-  '@oxlint/binding-win32-x64-msvc@1.90.0':
-    resolution: {integrity: sha512-30JiaFEBUB9peEOcvVM8ggo88SoN/IdSr9DW505JdBji/R6dM66gKEiG65hw6qcaF2f4mO0cEJ+RwRZprmun9g==}
+  '@oxlint/binding-win32-x64-msvc@1.100.0':
+    resolution: {integrity: sha512-SZuxZpXZpK80I6aLa4YzV3U7CQwTpaw9yMLa0Gf7MDxD+qO3TMFbM2yZtAdiF/4SR00rYQbJN0jeg6JHf2jxCQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [x64]
     os: [win32]
@@ -2866,8 +2866,8 @@ packages:
       oxc-resolver:
         optional: true
 
-  effect@4.2.1:
-    resolution: {integrity: sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==}
+  effect@4.2.2:
+    resolution: {integrity: sha512-iYBilUlMJY+NaRfUTB9XmljxG4Dm/q7NDTo6CP5qocYvB91+3XzcFtJnVxKHqU09HZ509TxPtQegXad6Uqnrpg==}
 
   emoji-regex@10.6.0:
     resolution: {integrity: sha512-toUI84YS5YmxW219erniWD0CIVOo46xGKColeNQRgOzDorgBi1v4D71/OFzgD9GO2UGKIv1C3Sp8DAn0+j5w7A==}
@@ -3276,16 +3276,16 @@ packages:
       rolldown:
         optional: true
 
-  oxlint-tsgolint@7.0.2005:
-    resolution: {integrity: sha512-6ccPGu4u4J9bwYPHXBFPee3RZrX3BboRdU7k14zRDDB1lvN3O7J/vPRFdaEfa1+CWx4xnQQOp4ctoaF66oO0uw==}
+  oxlint-tsgolint@7.1.2000:
+    resolution: {integrity: sha512-68l34ESlIXFn0JtCinOxbQbGQLBUW26FNXMzyNFjNdpRdHcKGuWF9hbalDC5qaZyc9X1O4Uo3pIQj76GUJIHaA==}
     hasBin: true
 
-  oxlint@1.90.0:
-    resolution: {integrity: sha512-RkTN9EmgIUpLuhNoLhO3OliMGJlvb3Dk7XVjBZnfoMCHrVpuz5ESd97klfiyYeV7XfA2lNLnDCPMkUI+Qw5How==}
+  oxlint@1.100.0:
+    resolution: {integrity: sha512-H4qvhfPkVKiO5sA2WH3eE9u2fqd+222aNgyY4lAH7RxtantE5LC1XR47lS6nvD53OTFADyifrVwMB2/+GIiymA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
-      oxlint-tsgolint: '>=7.0.2005'
+      oxlint-tsgolint: '>=7.0.2008'
       vite-plus: '*'
     peerDependenciesMeta:
       oxlint-tsgolint:
@@ -3961,106 +3961,106 @@ snapshots:
 
   '@conventional-changelog/template@1.4.1': {}
 
-  '@effect/opentelemetry@4.2.1(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)':
+  '@effect/opentelemetry@4.2.2(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)':
     dependencies:
       '@opentelemetry/semantic-conventions': 1.45.0
-      effect: 4.2.1
+      effect: 4.2.2
     optionalDependencies:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/sdk-metrics': 2.12.0(@opentelemetry/api@1.10.0)
 
-  '@effect/platform-node-shared@4.1.2(effect@4.2.1)':
+  '@effect/platform-node-shared@4.1.2(effect@4.2.2)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.2.1
+      effect: 4.2.2
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node-shared@4.1.4(effect@4.2.1)':
+  '@effect/platform-node-shared@4.1.4(effect@4.2.2)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.2.1
+      effect: 4.2.2
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node-shared@4.2.1(effect@4.2.1)':
+  '@effect/platform-node-shared@4.2.2(effect@4.2.2)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.2.1
+      effect: 4.2.2
       ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.2(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))':
+  '@effect/platform-node@4.1.2(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@effect/platform-node-shared': 4.1.2(effect@4.2.1)
-      effect: 4.2.1
+      '@effect/platform-node-shared': 4.1.2(effect@4.2.2)
+      effect: 4.2.2
       redis: 6.3.1(@opentelemetry/api@1.10.0)
       undici: 8.14.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))':
+  '@effect/platform-node@4.1.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@effect/platform-node-shared': 4.1.4(effect@4.2.1)
-      effect: 4.2.1
+      '@effect/platform-node-shared': 4.1.4(effect@4.2.2)
+      effect: 4.2.2
       redis: 6.3.1(@opentelemetry/api@1.10.0)
       undici: 8.14.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.2.1(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))':
+  '@effect/platform-node@4.2.2(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))':
     dependencies:
-      '@effect/platform-node-shared': 4.2.1(effect@4.2.1)
-      effect: 4.2.1
+      '@effect/platform-node-shared': 4.2.2(effect@4.2.2)
+      effect: 4.2.2
       redis: 6.3.1(@opentelemetry/api@1.10.0)
       undici: 8.14.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/sql-pglite@4.2.1(effect@4.2.1)':
+  '@effect/sql-pglite@4.2.2(effect@4.2.2)':
     dependencies:
       '@electric-sql/pglite': 0.5.17
-      effect: 4.2.1
+      effect: 4.2.2
 
-  '@effect/tsgo-darwin-arm64@0.64.1':
+  '@effect/tsgo-darwin-arm64@0.81.1':
     optional: true
 
-  '@effect/tsgo-darwin-x64@0.64.1':
+  '@effect/tsgo-darwin-x64@0.81.1':
     optional: true
 
-  '@effect/tsgo-linux-arm64@0.64.1':
+  '@effect/tsgo-linux-arm64@0.81.1':
     optional: true
 
-  '@effect/tsgo-linux-arm@0.64.1':
+  '@effect/tsgo-linux-arm@0.81.1':
     optional: true
 
-  '@effect/tsgo-linux-x64@0.64.1':
+  '@effect/tsgo-linux-x64@0.81.1':
     optional: true
 
-  '@effect/tsgo-win32-arm64@0.64.1':
+  '@effect/tsgo-win32-arm64@0.81.1':
     optional: true
 
-  '@effect/tsgo-win32-x64@0.64.1':
+  '@effect/tsgo-win32-x64@0.81.1':
     optional: true
 
-  '@effect/tsgo@0.64.1':
+  '@effect/tsgo@0.81.1':
     optionalDependencies:
-      '@effect/tsgo-darwin-arm64': 0.64.1
-      '@effect/tsgo-darwin-x64': 0.64.1
-      '@effect/tsgo-linux-arm': 0.64.1
-      '@effect/tsgo-linux-arm64': 0.64.1
-      '@effect/tsgo-linux-x64': 0.64.1
-      '@effect/tsgo-win32-arm64': 0.64.1
-      '@effect/tsgo-win32-x64': 0.64.1
+      '@effect/tsgo-darwin-arm64': 0.81.1
+      '@effect/tsgo-darwin-x64': 0.81.1
+      '@effect/tsgo-linux-arm': 0.81.1
+      '@effect/tsgo-linux-arm64': 0.81.1
+      '@effect/tsgo-linux-x64': 0.81.1
+      '@effect/tsgo-win32-arm64': 0.81.1
+      '@effect/tsgo-win32-x64': 0.81.1
 
   '@electric-sql/pglite@0.5.17': {}
 
@@ -4567,133 +4567,133 @@ snapshots:
 
   '@oxc-project/types@0.163.0': {}
 
-  '@oxlint-tsgolint/darwin-arm64@7.0.2005':
+  '@oxlint-tsgolint/darwin-arm64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/darwin-x64@7.0.2005':
+  '@oxlint-tsgolint/darwin-x64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/linux-arm64@7.0.2005':
+  '@oxlint-tsgolint/linux-arm64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/linux-x64@7.0.2005':
+  '@oxlint-tsgolint/linux-x64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/win32-arm64@7.0.2005':
+  '@oxlint-tsgolint/win32-arm64@7.1.2000':
     optional: true
 
-  '@oxlint-tsgolint/win32-x64@7.0.2005':
+  '@oxlint-tsgolint/win32-x64@7.1.2000':
     optional: true
 
-  '@oxlint/binding-android-arm-eabi@1.90.0':
+  '@oxlint/binding-android-arm-eabi@1.100.0':
     optional: true
 
   '@oxlint/binding-android-arm-eabi@1.93.0':
     optional: true
 
-  '@oxlint/binding-android-arm64@1.90.0':
+  '@oxlint/binding-android-arm64@1.100.0':
     optional: true
 
   '@oxlint/binding-android-arm64@1.93.0':
     optional: true
 
-  '@oxlint/binding-darwin-arm64@1.90.0':
+  '@oxlint/binding-darwin-arm64@1.100.0':
     optional: true
 
   '@oxlint/binding-darwin-arm64@1.93.0':
     optional: true
 
-  '@oxlint/binding-darwin-x64@1.90.0':
+  '@oxlint/binding-darwin-x64@1.100.0':
     optional: true
 
   '@oxlint/binding-darwin-x64@1.93.0':
     optional: true
 
-  '@oxlint/binding-freebsd-x64@1.90.0':
+  '@oxlint/binding-freebsd-x64@1.100.0':
     optional: true
 
   '@oxlint/binding-freebsd-x64@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-arm-gnueabihf@1.90.0':
+  '@oxlint/binding-linux-arm-gnueabihf@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-arm-gnueabihf@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-arm-musleabihf@1.90.0':
+  '@oxlint/binding-linux-arm-musleabihf@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-arm-musleabihf@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-arm64-gnu@1.90.0':
+  '@oxlint/binding-linux-arm64-gnu@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-arm64-gnu@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-arm64-musl@1.90.0':
+  '@oxlint/binding-linux-arm64-musl@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-arm64-musl@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-ppc64-gnu@1.90.0':
+  '@oxlint/binding-linux-ppc64-gnu@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-ppc64-gnu@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-riscv64-gnu@1.90.0':
+  '@oxlint/binding-linux-riscv64-gnu@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-riscv64-gnu@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-riscv64-musl@1.90.0':
+  '@oxlint/binding-linux-riscv64-musl@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-riscv64-musl@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-s390x-gnu@1.90.0':
+  '@oxlint/binding-linux-s390x-gnu@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-s390x-gnu@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-x64-gnu@1.90.0':
+  '@oxlint/binding-linux-x64-gnu@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-x64-gnu@1.93.0':
     optional: true
 
-  '@oxlint/binding-linux-x64-musl@1.90.0':
+  '@oxlint/binding-linux-x64-musl@1.100.0':
     optional: true
 
   '@oxlint/binding-linux-x64-musl@1.93.0':
     optional: true
 
-  '@oxlint/binding-openharmony-arm64@1.90.0':
+  '@oxlint/binding-openharmony-arm64@1.100.0':
     optional: true
 
   '@oxlint/binding-openharmony-arm64@1.93.0':
     optional: true
 
-  '@oxlint/binding-win32-arm64-msvc@1.90.0':
+  '@oxlint/binding-win32-arm64-msvc@1.100.0':
     optional: true
 
   '@oxlint/binding-win32-arm64-msvc@1.93.0':
     optional: true
 
-  '@oxlint/binding-win32-ia32-msvc@1.90.0':
+  '@oxlint/binding-win32-ia32-msvc@1.100.0':
     optional: true
 
   '@oxlint/binding-win32-ia32-msvc@1.93.0':
     optional: true
 
-  '@oxlint/binding-win32-x64-msvc@1.90.0':
+  '@oxlint/binding-win32-x64-msvc@1.100.0':
     optional: true
 
   '@oxlint/binding-win32-x64-msvc@1.93.0':
@@ -5121,27 +5121,27 @@ snapshots:
 
   '@systemfsoftware/arethetypeswrong-cli@4.2.0': {}
 
-  '@systemfsoftware/conformance-spec@1.1.12(effect@4.2.1)':
+  '@systemfsoftware/conformance-spec@1.1.12(effect@4.2.2)':
     dependencies:
-      '@systemfsoftware/effect-sim-kernel': 2.1.6(effect@4.2.1)
-      effect: 4.2.1
+      '@systemfsoftware/effect-sim-kernel': 2.1.6(effect@4.2.2)
+      effect: 4.2.2
 
-  '@systemfsoftware/effect-cell-types@12.2.7(effect@4.2.1)':
+  '@systemfsoftware/effect-cell-types@12.2.7(effect@4.2.2)':
     dependencies:
-      effect: 4.2.1
+      effect: 4.2.2
 
-  '@systemfsoftware/effect-gherkin-spec@8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)':
+  '@systemfsoftware/effect-gherkin-spec@8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)':
     dependencies:
-      '@systemfsoftware/effect-spec-runtime': 1.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
-      '@systemfsoftware/vitest': 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
-      effect: 4.2.1
+      '@systemfsoftware/effect-spec-runtime': 1.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)
+      '@systemfsoftware/vitest': 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+      effect: 4.2.2
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@systemfsoftware/effect-readiness@1.1.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(typescript@7.0.2)':
+  '@systemfsoftware/effect-readiness@1.1.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(typescript@7.0.2)':
     dependencies:
-      '@effect/platform-node': 4.2.1(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))
-      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.1)
-      effect: 4.2.1
+      '@effect/platform-node': 4.2.2(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))
+      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.2)
+      effect: 4.2.2
       typescript: 7.0.2
     transitivePeerDependencies:
       - bufferutil
@@ -5154,110 +5154,110 @@ snapshots:
       oxc-parser: 0.163.0
       typescript: 7.0.2
 
-  '@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2)':
+  '@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2)':
     dependencies:
-      effect: 4.2.1
+      effect: 4.2.2
     optionalDependencies:
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@systemfsoftware/effect-schema-recursion-budget@2.0.14(effect@4.2.1)':
+  '@systemfsoftware/effect-schema-recursion-budget@2.0.14(effect@4.2.2)':
     dependencies:
       '@oxc-project/types': 0.163.0
-      effect: 4.2.1
+      effect: 4.2.2
       oxc-parser: 0.163.0
 
-  '@systemfsoftware/effect-schema-vite@4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)':
+  '@systemfsoftware/effect-schema-vite@4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.2)(vitest@5.1.2))(effect@4.2.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)':
     dependencies:
       '@oxc-project/types': 0.163.0
       '@systemfsoftware/effect-schema-discovery': 2.1.8
-      '@systemfsoftware/effect-schema-law': 6.3.0(effect@4.2.1)(vitest@5.1.2)
-      '@systemfsoftware/effect-schema-recursion-budget': 2.0.14(effect@4.2.1)
-      effect: 4.2.1
+      '@systemfsoftware/effect-schema-law': 6.3.0(effect@4.2.2)(vitest@5.1.2)
+      '@systemfsoftware/effect-schema-recursion-budget': 2.0.14(effect@4.2.2)
+      effect: 4.2.2
       oxc-parser: 0.163.0
       vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@systemfsoftware/effect-sim-kernel@2.1.6(effect@4.2.1)':
+  '@systemfsoftware/effect-sim-kernel@2.1.6(effect@4.2.2)':
     dependencies:
-      effect: 4.2.1
+      effect: 4.2.2
 
-  '@systemfsoftware/effect-spec-runtime@1.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)':
+  '@systemfsoftware/effect-spec-runtime@1.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.2)(vitest@5.1.2)':
     dependencies:
-      '@systemfsoftware/effect-sim-kernel': 2.1.6(effect@4.2.1)
-      '@systemfsoftware/vitest': 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
-      effect: 4.2.1
+      '@systemfsoftware/effect-sim-kernel': 2.1.6(effect@4.2.2)
+      '@systemfsoftware/vitest': 4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+      effect: 4.2.2
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@systemfsoftware/oxlint-config-cell-architecture@6.0.5(effect@4.2.1)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-config-cell-architecture@6.0.5(effect@4.2.2)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)':
     dependencies:
-      '@systemfsoftware/oxlint-config-rule-authoring': 3.0.6(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
-      '@systemfsoftware/oxlint-plugin-cell-architecture': 7.1.5(effect@4.2.1)(typescript@7.0.2)
-      effect: 4.2.1
-      oxlint: 1.90.0(oxlint-tsgolint@7.0.2005)
+      '@systemfsoftware/oxlint-config-rule-authoring': 3.0.6(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
+      '@systemfsoftware/oxlint-plugin-cell-architecture': 7.1.5(effect@4.2.2)(typescript@7.0.2)
+      effect: 4.2.2
+      oxlint: 1.100.0(oxlint-tsgolint@7.1.2000)
       typescript: 7.0.2
 
-  '@systemfsoftware/oxlint-config-dmmf@4.0.2(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-config-dmmf@4.0.2(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)':
     dependencies:
-      '@systemfsoftware/oxlint-config-rule-authoring': 3.0.6(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
-      '@systemfsoftware/oxlint-plugin-dmmf-workflow': 7.1.5(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(typescript@7.0.2)
-      '@systemfsoftware/oxlint-plugin-effect-schema': 6.0.5(effect@4.2.1)(typescript@7.0.2)
-      effect: 4.2.1
-      oxlint: 1.90.0(oxlint-tsgolint@7.0.2005)
-      oxlint-tsgolint: 7.0.2005
-      typescript: 7.0.2
-    transitivePeerDependencies:
-      - vite-plus
-
-  '@systemfsoftware/oxlint-config-recommended@6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)':
-    dependencies:
-      '@effect/tsgo': 0.64.1
-      '@systemfsoftware/oxlint-config-cell-architecture': 6.0.5(effect@4.2.1)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
-      '@systemfsoftware/oxlint-config-dmmf': 4.0.2(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
-      '@systemfsoftware/oxlint-config-rule-authoring': 3.0.6(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
-      '@systemfsoftware/oxlint-plugin-effect-platform': 2.2.0(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(typescript@7.0.2)
-      '@systemfsoftware/oxlint-plugin-test-discipline': 6.1.3(effect@4.2.1)(typescript@7.0.2)
-      effect: 4.2.1
-      oxlint: 1.90.0(oxlint-tsgolint@7.0.2005)
-      oxlint-tsgolint: 7.0.2005
+      '@systemfsoftware/oxlint-config-rule-authoring': 3.0.6(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
+      '@systemfsoftware/oxlint-plugin-dmmf-workflow': 7.1.5(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(typescript@7.0.2)
+      '@systemfsoftware/oxlint-plugin-effect-schema': 6.0.5(effect@4.2.2)(typescript@7.0.2)
+      effect: 4.2.2
+      oxlint: 1.100.0(oxlint-tsgolint@7.1.2000)
+      oxlint-tsgolint: 7.1.2000
       typescript: 7.0.2
     transitivePeerDependencies:
       - vite-plus
 
-  '@systemfsoftware/oxlint-config-rule-authoring@3.0.6(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-config-recommended@6.0.1(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)':
     dependencies:
-      oxlint: 1.90.0(oxlint-tsgolint@7.0.2005)
+      '@effect/tsgo': 0.81.1
+      '@systemfsoftware/oxlint-config-cell-architecture': 6.0.5(effect@4.2.2)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
+      '@systemfsoftware/oxlint-config-dmmf': 4.0.2(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
+      '@systemfsoftware/oxlint-config-rule-authoring': 3.0.6(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)
+      '@systemfsoftware/oxlint-plugin-effect-platform': 2.2.0(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(typescript@7.0.2)
+      '@systemfsoftware/oxlint-plugin-test-discipline': 6.1.3(effect@4.2.2)(typescript@7.0.2)
+      effect: 4.2.2
+      oxlint: 1.100.0(oxlint-tsgolint@7.1.2000)
+      oxlint-tsgolint: 7.1.2000
+      typescript: 7.0.2
+    transitivePeerDependencies:
+      - vite-plus
+
+  '@systemfsoftware/oxlint-config-rule-authoring@3.0.6(oxlint@1.100.0(oxlint-tsgolint@7.1.2000))(typescript@7.0.2)':
+    dependencies:
+      oxlint: 1.100.0(oxlint-tsgolint@7.1.2000)
       typescript: 7.0.2
 
-  '@systemfsoftware/oxlint-plugin-cell-architecture@7.1.5(effect@4.2.1)(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-plugin-cell-architecture@7.1.5(effect@4.2.2)(typescript@7.0.2)':
     dependencies:
       '@oxc-project/types': 0.161.0
       '@oxlint/plugins': 1.93.0
-      effect: 4.2.1
+      effect: 4.2.2
       typescript: 7.0.2
 
-  '@systemfsoftware/oxlint-plugin-dmmf-workflow@7.1.5(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-plugin-dmmf-workflow@7.1.5(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(typescript@7.0.2)':
     dependencies:
       '@oxc-project/types': 0.155.0
       '@oxlint/plugins': 1.93.0
-      effect: 4.2.1
-      oxlint: 1.93.0(oxlint-tsgolint@7.0.2005)
+      effect: 4.2.2
+      oxlint: 1.93.0(oxlint-tsgolint@7.1.2000)
       typescript: 7.0.2
     transitivePeerDependencies:
       - oxlint-tsgolint
       - vite-plus
 
-  '@systemfsoftware/oxlint-plugin-effect-platform@2.2.0(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-plugin-effect-platform@2.2.0(effect@4.2.2)(oxlint-tsgolint@7.1.2000)(typescript@7.0.2)':
     dependencies:
       '@oxc-project/types': 0.159.0
       '@oxlint/plugins': 1.93.0
-      effect: 4.2.1
-      oxlint: 1.93.0(oxlint-tsgolint@7.0.2005)
+      effect: 4.2.2
+      oxlint: 1.93.0(oxlint-tsgolint@7.1.2000)
       typescript: 7.0.2
     transitivePeerDependencies:
       - oxlint-tsgolint
       - vite-plus
 
-  '@systemfsoftware/oxlint-plugin-effect-schema@6.0.5(effect@4.2.1)(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-plugin-effect-schema@6.0.5(effect@4.2.2)(typescript@7.0.2)':
     dependencies:
       '@oxc-project/types': 0.155.0
       '@oxlint/plugins': 1.89.0
@@ -5265,20 +5265,20 @@ snapshots:
       '@pnpm/workspace.projects-reader': 1101.1.9(@pnpm/logger@1100.0.0)
       '@pnpm/workspace.root-finder': 1100.1.8
       '@pnpm/workspace.workspace-manifest-reader': 1100.3.4
-      effect: 4.2.1
+      effect: 4.2.2
       typescript: 7.0.2
 
-  '@systemfsoftware/oxlint-plugin-test-discipline@6.1.3(effect@4.2.1)(typescript@7.0.2)':
+  '@systemfsoftware/oxlint-plugin-test-discipline@6.1.3(effect@4.2.2)(typescript@7.0.2)':
     dependencies:
       '@oxc-project/types': 0.155.0
       '@oxlint/plugins': 1.89.0
-      effect: 4.2.1
+      effect: 4.2.2
       oxc-parser: 0.155.0
       typescript: 7.0.2
 
-  '@systemfsoftware/stryker-config@0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))':
+  '@systemfsoftware/stryker-config@0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))':
     optionalDependencies:
-      '@systemfsoftware/stryker-js': 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
+      '@systemfsoftware/stryker-js': 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
 
   '@systemfsoftware/stryker-framework-interface@0.0.4':
     dependencies:
@@ -5309,52 +5309,52 @@ snapshots:
     transitivePeerDependencies:
       - rolldown
 
-  '@systemfsoftware/stryker-js-cli-contract@4.0.0(effect@4.2.1)':
+  '@systemfsoftware/stryker-js-cli-contract@4.0.0(effect@4.2.2)':
     dependencies:
-      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.1)
-      effect: 4.2.1
+      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.2)
+      effect: 4.2.2
 
-  '@systemfsoftware/stryker-js-instrumenter@17.0.0(effect@4.2.1)(rolldown@1.3.4)':
+  '@systemfsoftware/stryker-js-instrumenter@17.0.0(effect@4.2.2)(rolldown@1.3.4)':
     dependencies:
       '@eslint-community/regexpp': 4.12.3
       '@noble/hashes': 2.4.0
       '@oxc-project/types': 0.150.0
-      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.1)
+      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.2)
       '@systemfsoftware/stryker-framework-interface': 0.0.4
-      '@systemfsoftware/stryker-js-cli-contract': 4.0.0(effect@4.2.1)
-      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.1)
-      effect: 4.2.1
+      '@systemfsoftware/stryker-js-cli-contract': 4.0.0(effect@4.2.2)
+      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.2)
+      effect: 4.2.2
       oxc-parser: 0.150.0
       oxc-walker: 1.1.1(@oxc-project/types@0.150.0)(oxc-parser@0.150.0)(rolldown@1.3.4)
     transitivePeerDependencies:
       - rolldown
 
-  '@systemfsoftware/stryker-js-plugin-interface@21.0.0(effect@4.2.1)':
+  '@systemfsoftware/stryker-js-plugin-interface@21.0.0(effect@4.2.2)':
     dependencies:
       '@systemfsoftware/stryker-ignorer-interface': 0.1.5
-      effect: 4.2.1
+      effect: 4.2.2
 
-  '@systemfsoftware/stryker-js-plugin-runtime@9.0.4(effect@4.2.1)':
+  '@systemfsoftware/stryker-js-plugin-runtime@9.0.4(effect@4.2.2)':
     dependencies:
       '@opentelemetry/api': 1.10.0
-      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.1)
-      '@systemfsoftware/stryker-js-cli-contract': 4.0.0(effect@4.2.1)
-      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.1)
-      effect: 4.2.1
+      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.2)
+      '@systemfsoftware/stryker-js-cli-contract': 4.0.0(effect@4.2.2)
+      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.2)
+      effect: 4.2.2
 
-  '@systemfsoftware/stryker-js-typescript-checker@10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(rolldown@1.3.4)(supports-color@8.1.1)':
+  '@systemfsoftware/stryker-js-typescript-checker@10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(rolldown@1.3.4)(supports-color@8.1.1)':
     dependencies:
-      '@effect/opentelemetry': 4.2.1(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)
+      '@effect/opentelemetry': 4.2.2(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)
       '@noble/hashes': 2.4.0
       '@opentelemetry/exporter-trace-otlp-http': 0.222.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-node': 0.222.0(@opentelemetry/api@1.10.0)(supports-color@8.1.1)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
-      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.1)
-      '@systemfsoftware/stryker-js-cli-contract': 4.0.0(effect@4.2.1)
-      '@systemfsoftware/stryker-js-instrumenter': 17.0.0(effect@4.2.1)(rolldown@1.3.4)
-      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.1)
-      '@systemfsoftware/stryker-js-plugin-runtime': 9.0.4(effect@4.2.1)
-      effect: 4.2.1
+      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.2)
+      '@systemfsoftware/stryker-js-cli-contract': 4.0.0(effect@4.2.2)
+      '@systemfsoftware/stryker-js-instrumenter': 17.0.0(effect@4.2.2)(rolldown@1.3.4)
+      '@systemfsoftware/stryker-js-plugin-interface': 21.0.0(effect@4.2.2)
+      '@systemfsoftware/stryker-js-plugin-runtime': 9.0.4(effect@4.2.2)
+      effect: 4.2.2
       typescript: 7.0.2
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -5366,13 +5366,13 @@ snapshots:
       - rolldown
       - supports-color
 
-  '@systemfsoftware/stryker-js-vitest-runner@10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)':
+  '@systemfsoftware/stryker-js-vitest-runner@10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(supports-color@8.1.1)(vitest@5.1.2)':
     dependencies:
-      '@effect/opentelemetry': 4.2.1(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)
+      '@effect/opentelemetry': 4.2.2(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)
       '@opentelemetry/exporter-trace-otlp-http': 0.222.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-node': 0.222.0(@opentelemetry/api@1.10.0)(supports-color@8.1.1)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
-      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.1)
+      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.2)
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -5384,20 +5384,20 @@ snapshots:
       - effect
       - supports-color
 
-  '@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)':
+  '@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)':
     dependencies:
-      '@effect/opentelemetry': 4.2.1(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)
-      '@effect/platform-node': 4.1.2(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))
-      '@effect/platform-node-shared': 4.1.2(effect@4.2.1)
+      '@effect/opentelemetry': 4.2.2(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)
+      '@effect/platform-node': 4.1.2(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))
+      '@effect/platform-node-shared': 4.1.2(effect@4.2.2)
       '@noble/hashes': 2.4.0
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/exporter-metrics-otlp-http': 0.222.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/exporter-trace-otlp-http': 0.222.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-metrics': 2.12.0(@opentelemetry/api@1.10.0)
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.10.0)
-      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.1)
-      '@systemfsoftware/stryker-js-vm-runner': '@systemfsoftware/stryker-js-vitest-runner@10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)'
-      effect: 4.2.1
+      '@systemfsoftware/effect-cell-types': 12.2.7(effect@4.2.2)
+      '@systemfsoftware/stryker-js-vm-runner': '@systemfsoftware/stryker-js-vitest-runner@10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.2)(supports-color@8.1.1)(vitest@5.1.2)'
+      effect: 4.2.2
       yaml: 2.9.1
     transitivePeerDependencies:
       - '@opentelemetry/resources'
@@ -5422,10 +5422,10 @@ snapshots:
       vite: 8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)':
+  '@systemfsoftware/vitest@4.4.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)':
     dependencies:
-      '@effect/platform-node': 4.1.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))
-      effect: 4.2.1
+      '@effect/platform-node': 4.1.4(effect@4.2.2)(redis@6.3.1(@opentelemetry/api@1.10.0))
+      effect: 4.2.2
       vitest: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - bufferutil
@@ -5725,7 +5725,7 @@ snapshots:
 
   dts-resolver@3.0.0: {}
 
-  effect@4.2.1: {}
+  effect@4.2.2: {}
 
   emoji-regex@10.6.0: {}
 
@@ -6098,39 +6098,39 @@ snapshots:
       oxc-parser: 0.150.0
       rolldown: 1.3.4
 
-  oxlint-tsgolint@7.0.2005:
+  oxlint-tsgolint@7.1.2000:
     optionalDependencies:
-      '@oxlint-tsgolint/darwin-arm64': 7.0.2005
-      '@oxlint-tsgolint/darwin-x64': 7.0.2005
-      '@oxlint-tsgolint/linux-arm64': 7.0.2005
-      '@oxlint-tsgolint/linux-x64': 7.0.2005
-      '@oxlint-tsgolint/win32-arm64': 7.0.2005
-      '@oxlint-tsgolint/win32-x64': 7.0.2005
+      '@oxlint-tsgolint/darwin-arm64': 7.1.2000
+      '@oxlint-tsgolint/darwin-x64': 7.1.2000
+      '@oxlint-tsgolint/linux-arm64': 7.1.2000
+      '@oxlint-tsgolint/linux-x64': 7.1.2000
+      '@oxlint-tsgolint/win32-arm64': 7.1.2000
+      '@oxlint-tsgolint/win32-x64': 7.1.2000
 
-  oxlint@1.90.0(oxlint-tsgolint@7.0.2005):
+  oxlint@1.100.0(oxlint-tsgolint@7.1.2000):
     optionalDependencies:
-      '@oxlint/binding-android-arm-eabi': 1.90.0
-      '@oxlint/binding-android-arm64': 1.90.0
-      '@oxlint/binding-darwin-arm64': 1.90.0
-      '@oxlint/binding-darwin-x64': 1.90.0
-      '@oxlint/binding-freebsd-x64': 1.90.0
-      '@oxlint/binding-linux-arm-gnueabihf': 1.90.0
-      '@oxlint/binding-linux-arm-musleabihf': 1.90.0
-      '@oxlint/binding-linux-arm64-gnu': 1.90.0
-      '@oxlint/binding-linux-arm64-musl': 1.90.0
-      '@oxlint/binding-linux-ppc64-gnu': 1.90.0
-      '@oxlint/binding-linux-riscv64-gnu': 1.90.0
-      '@oxlint/binding-linux-riscv64-musl': 1.90.0
-      '@oxlint/binding-linux-s390x-gnu': 1.90.0
-      '@oxlint/binding-linux-x64-gnu': 1.90.0
-      '@oxlint/binding-linux-x64-musl': 1.90.0
-      '@oxlint/binding-openharmony-arm64': 1.90.0
-      '@oxlint/binding-win32-arm64-msvc': 1.90.0
-      '@oxlint/binding-win32-ia32-msvc': 1.90.0
-      '@oxlint/binding-win32-x64-msvc': 1.90.0
-      oxlint-tsgolint: 7.0.2005
+      '@oxlint/binding-android-arm-eabi': 1.100.0
+      '@oxlint/binding-android-arm64': 1.100.0
+      '@oxlint/binding-darwin-arm64': 1.100.0
+      '@oxlint/binding-darwin-x64': 1.100.0
+      '@oxlint/binding-freebsd-x64': 1.100.0
+      '@oxlint/binding-linux-arm-gnueabihf': 1.100.0
+      '@oxlint/binding-linux-arm-musleabihf': 1.100.0
+      '@oxlint/binding-linux-arm64-gnu': 1.100.0
+      '@oxlint/binding-linux-arm64-musl': 1.100.0
+      '@oxlint/binding-linux-ppc64-gnu': 1.100.0
+      '@oxlint/binding-linux-riscv64-gnu': 1.100.0
+      '@oxlint/binding-linux-riscv64-musl': 1.100.0
+      '@oxlint/binding-linux-s390x-gnu': 1.100.0
+      '@oxlint/binding-linux-x64-gnu': 1.100.0
+      '@oxlint/binding-linux-x64-musl': 1.100.0
+      '@oxlint/binding-openharmony-arm64': 1.100.0
+      '@oxlint/binding-win32-arm64-msvc': 1.100.0
+      '@oxlint/binding-win32-ia32-msvc': 1.100.0
+      '@oxlint/binding-win32-x64-msvc': 1.100.0
+      oxlint-tsgolint: 7.1.2000
 
-  oxlint@1.93.0(oxlint-tsgolint@7.0.2005):
+  oxlint@1.93.0(oxlint-tsgolint@7.1.2000):
     optionalDependencies:
       '@oxlint/binding-android-arm-eabi': 1.93.0
       '@oxlint/binding-android-arm64': 1.93.0
@@ -6151,7 +6151,7 @@ snapshots:
       '@oxlint/binding-win32-arm64-msvc': 1.93.0
       '@oxlint/binding-win32-ia32-msvc': 1.93.0
       '@oxlint/binding-win32-x64-msvc': 1.93.0
-      oxlint-tsgolint: 7.0.2005
+      oxlint-tsgolint: 7.1.2000
 
   p-filter@4.1.0:
     dependencies:
