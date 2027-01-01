@@ -1,5 +1,11 @@
 # @systemfsoftware/effect-daemon-process
 
+## 2.1.0
+
+### Minor Changes
+
+- Add `WorkerMedium`, which supervises worker threads on Node.js and Bun, and `WorkerProgram`, which a worker runs. A worker that crashes, hangs, reports itself unhealthy or outgrows its heap limit is replaced while the others keep running.
+
 ## 2.0.0
 
 ### Major Changes
