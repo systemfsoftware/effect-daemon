@@ -13,7 +13,7 @@
   },
   "homepage": "https://github.com/systemfsoftware/effect-daemon/tree/main/packages/effect-daemon-process#readme",
   "bugs": "https://github.com/systemfsoftware/effect-daemon/issues",
-  "description": "The effect-daemon-spec medium over operating-system child processes — a command spec spawned through ChildProcessSpawner, its exit code and terminating signal reported as observed, and its shutdown mapped to SIGTERM and SIGKILL.",
+  "description": "The effect-daemon-spec media over operating-system child processes and over worker threads: each child reports its own end as observed, so one that crashes or hangs is replaced alone.",
   "keywords": [
     "effect",
     "effect-ts",
@@ -21,7 +21,10 @@
     "supervisor",
     "daemon",
     "process",
-    "child-process"
+    "child-process",
+    "worker",
+    "worker-threads",
+    "bun"
   ],
   "type": "module",
   "files": [
@@ -42,6 +45,7 @@
     "build": "tsdown -l warn && pnpm api:check",
     "typecheck": "tsc -b",
     "test": "vitest run --project unit",
+    "test:bun": "bun --conditions=@systemfsoftware/source tests/__fixtures__/on-bun.mjs",
     "mutation": "stryker run",
     "lint": "f=${OXLINT_FORMAT:-${AGENT:+agent}}; effect-tsgo oxlint . --format=${f:-default}",
     "attw": "attw --pack .",

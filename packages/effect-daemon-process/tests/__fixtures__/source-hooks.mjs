@@ -1,6 +1,6 @@
 import * as nodeModule from 'node:module'
 
-const PACKAGE = '@systemfsoftware/effect-daemon-worker'
+const PACKAGE = '@systemfsoftware/effect-daemon-process'
 
 // A worker thread starts a plain runtime, outside the test runner. Node runs the sources as
 // they are, once their imports of built files point at them. Bun does that itself, has no

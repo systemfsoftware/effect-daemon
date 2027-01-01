@@ -48,7 +48,7 @@ const SILENT_AFTER_MILLIS = 2_000
 export const port = Supervisor.Medium.MediumPort<WorkerCommand, WorkerStartFailure, Scope.Scope>('WorkerMedium')
 
 const WorkerStartedTypeId: unique symbol = Symbol.for(
-  '@systemfsoftware/effect-daemon-worker/WorkerMedium/Started',
+  '@systemfsoftware/effect-daemon-process/WorkerMedium/Started',
 )
 type WorkerStartedTypeId = typeof WorkerStartedTypeId
 
