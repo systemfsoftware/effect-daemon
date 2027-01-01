@@ -698,6 +698,91 @@ importers:
         specifier: 'catalog:'
         version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
 
+  packages/effect-daemon-worker:
+    dependencies:
+      '@systemfsoftware/effect-cell-types':
+        specifier: ^12.2.7
+        version: 12.2.7(effect@4.2.1)
+      '@systemfsoftware/effect-daemon-conformance':
+        specifier: workspace:^
+        version: link:../effect-daemon-conformance
+      '@systemfsoftware/effect-daemon-spec':
+        specifier: workspace:^
+        version: link:../effect-daemon-spec
+    devDependencies:
+      '@microsoft/api-extractor':
+        specifier: 'catalog:'
+        version: 7.60.2(@types/node@26.6.11)
+      '@systemfsoftware/arethetypeswrong-cli':
+        specifier: 'catalog:'
+        version: 4.2.0
+      '@systemfsoftware/conformance-spec':
+        specifier: 1.1.12
+        version: 1.1.12(effect@4.2.1)
+      '@systemfsoftware/effect-gherkin-spec':
+        specifier: 8.4.7
+        version: 8.4.7(@systemfsoftware/vitest@4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2))(effect@4.2.1)(vitest@5.1.2)
+      '@systemfsoftware/effect-schema-law':
+        specifier: ^6.3.0
+        version: 6.3.0(effect@4.2.1)(vitest@5.1.2)
+      '@systemfsoftware/effect-schema-vite':
+        specifier: ^4.0.1
+        version: 4.0.1(@systemfsoftware/effect-schema-law@6.3.0(effect@4.2.1)(vitest@5.1.2))(effect@4.2.1)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+      '@systemfsoftware/oxlint-config-recommended':
+        specifier: ^6.0.1
+        version: 6.0.1(effect@4.2.1)(oxlint-tsgolint@7.0.2005)(oxlint@1.90.0(oxlint-tsgolint@7.0.2005))(typescript@7.0.2)
+      '@systemfsoftware/stryker-config':
+        specifier: ^0.3.3
+        version: 0.3.3(@systemfsoftware/stryker-js@23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2))
+      '@systemfsoftware/stryker-ignorer-effect-schema-declarations':
+        specifier: catalog:stryker
+        version: 0.3.3(rolldown@1.3.4)
+      '@systemfsoftware/stryker-ignorer-in-source-vitest-block':
+        specifier: catalog:stryker
+        version: 0.1.5(rolldown@1.3.4)
+      '@systemfsoftware/stryker-js':
+        specifier: catalog:stryker
+        version: 23.3.0(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(supports-color@8.1.1)(vitest@5.1.2)
+      '@systemfsoftware/stryker-js-typescript-checker':
+        specifier: catalog:stryker
+        version: 10.0.4(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(rolldown@1.3.4)(supports-color@8.1.1)
+      '@systemfsoftware/stryker-js-vitest-runner':
+        specifier: catalog:stryker
+        version: 10.2.0(@opentelemetry/api@1.10.0)(@opentelemetry/sdk-metrics@2.12.0(@opentelemetry/api@1.10.0))(@opentelemetry/semantic-conventions@1.45.0)(effect@4.2.1)(supports-color@8.1.1)(vitest@5.1.2)
+      '@systemfsoftware/tsconfig':
+        specifier: ^2.3.2
+        version: 2.3.2
+      '@systemfsoftware/tsdown-config':
+        specifier: ^0.2.4
+        version: 0.2.4(@microsoft/api-extractor@7.60.2(@types/node@26.6.11))(tsdown@0.23.8(typescript@7.0.2))
+      '@systemfsoftware/vitest':
+        specifier: 4.4.4
+        version: 4.4.4(effect@4.2.1)(redis@6.3.1(@opentelemetry/api@1.10.0))(vitest@5.1.2)
+      '@systemfsoftware/vitest-config':
+        specifier: ^0.2.4
+        version: 0.2.4(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(vitest@5.1.2)
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.11
+      effect:
+        specifier: 'catalog:'
+        version: 4.2.1
+      oxlint:
+        specifier: catalog:oxlint
+        version: 1.90.0(oxlint-tsgolint@7.0.2005)
+      rimraf:
+        specifier: 'catalog:'
+        version: 6.1.4
+      tsdown:
+        specifier: 'catalog:'
+        version: 0.23.8(typescript@7.0.2)
+      typescript:
+        specifier: 'catalog:'
+        version: 7.0.2
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.11)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+
 packages:
 
   '@babel/code-frame@7.29.7':
