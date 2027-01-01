@@ -73,7 +73,10 @@ export const supervisorStepFor = (runtime: StepRuntime) =>
       Continue: (decision, command) =>
         Effect.andThen(
           persistStep(runtime, command.event, command.state, decision),
-          runBucketsOf(runtime, decision.commands),
+          Effect.andThen(
+            runBucketsOf(runtime, decision.commands),
+            Commands.probeOnTick(runtime.acquired, command.event, decision.core.policy.livenessTickMillis),
+          ),
         ),
       RestartChildren: (decision, command) =>
         Effect.andThen(
