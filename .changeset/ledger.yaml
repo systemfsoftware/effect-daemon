@@ -22,6 +22,10 @@
   dir: packages/effect-daemon-process
   intents:
     - require-node-26
+"@systemfsoftware/effect-daemon-process@2.1.0":
+  dir: packages/effect-daemon-process
+  intents:
+    - threads-beside-processes
 "@systemfsoftware/effect-daemon-socket@1.1.0":
   dir: packages/effect-daemon-socket
   intents:
