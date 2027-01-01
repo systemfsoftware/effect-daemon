@@ -55,7 +55,7 @@ export const conformanceDriver = (
   name: 'worker',
   declaration,
   // A thread loads its whole program before it can say it is ready, which a busy machine makes slow.
-  scenario: { millis: 90_000, startTimeoutMillis: 15_000, livenessTickMillis: 120_000 },
+  scenario: { millis: 90_000, startTimeoutMillis: 8_000, livenessTickMillis: 120_000 },
   port,
   launch: () => launchOf(options.entry),
 })
