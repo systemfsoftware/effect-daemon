@@ -2,18 +2,34 @@
   dir: packages/effect-daemon-cluster
   intents:
     - quick-owls-bow
+"@systemfsoftware/effect-daemon-cluster@2.0.0":
+  dir: packages/effect-daemon-cluster
+  intents:
+    - require-node-26
 "@systemfsoftware/effect-daemon-conformance@1.1.0":
   dir: packages/effect-daemon-conformance
   intents:
     - quick-owls-bow
+"@systemfsoftware/effect-daemon-conformance@2.0.0":
+  dir: packages/effect-daemon-conformance
+  intents:
+    - require-node-26
 "@systemfsoftware/effect-daemon-process@1.1.0":
   dir: packages/effect-daemon-process
   intents:
     - quick-owls-bow
+"@systemfsoftware/effect-daemon-process@2.0.0":
+  dir: packages/effect-daemon-process
+  intents:
+    - require-node-26
 "@systemfsoftware/effect-daemon-socket@1.1.0":
   dir: packages/effect-daemon-socket
   intents:
     - quick-owls-bow
+"@systemfsoftware/effect-daemon-socket@2.0.0":
+  dir: packages/effect-daemon-socket
+  intents:
+    - require-node-26
 "@systemfsoftware/effect-daemon-spec@6.0.8":
   dir: packages/effect-daemon-spec
   intents:
@@ -23,3 +39,8 @@
   intents:
     - calm-cores-hold
     - quick-owls-bow
+"@systemfsoftware/effect-daemon-spec@7.0.0":
+  dir: packages/effect-daemon-spec
+  intents:
+    - require-node-26
+    - steady-probes-run
