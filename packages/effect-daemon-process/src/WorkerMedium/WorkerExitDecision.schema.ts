@@ -2,7 +2,7 @@ import type { Supervisor } from '@systemfsoftware/effect-daemon-spec'
 import { Match, Schema } from 'effect'
 
 const WorkerExitDecisionTypeId: unique symbol = Symbol.for(
-  '@systemfsoftware/effect-daemon-worker/WorkerExitDecision',
+  '@systemfsoftware/effect-daemon-process/WorkerExitDecision',
 )
 type WorkerExitDecisionTypeId = typeof WorkerExitDecisionTypeId
 

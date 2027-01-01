@@ -1,6 +1,6 @@
 import { Conformance } from '@systemfsoftware/effect-daemon-conformance'
+import { WorkerMedium } from '@systemfsoftware/effect-daemon-process'
 import { Supervisor } from '@systemfsoftware/effect-daemon-spec'
-import { WorkerMedium } from '@systemfsoftware/effect-daemon-worker'
 import { Effect, Layer, type Scope } from 'effect'
 
 export const workerDriver = WorkerMedium.conformanceDriver({

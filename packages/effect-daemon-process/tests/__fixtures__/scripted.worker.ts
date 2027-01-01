@@ -1,7 +1,7 @@
 import './source-hooks.mjs'
 import { Deferred, Effect, Option, Schema } from 'effect'
 
-const { WorkerProgram } = await import('@systemfsoftware/effect-daemon-worker')
+const { WorkerProgram } = await import('@systemfsoftware/effect-daemon-process')
 
 const Script = Schema.Struct({
   steps: Schema.instanceOf(Int32Array),

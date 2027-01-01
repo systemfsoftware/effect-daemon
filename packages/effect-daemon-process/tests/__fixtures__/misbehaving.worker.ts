@@ -1,7 +1,7 @@
 import './source-hooks.mjs'
 import { Effect, Schema } from 'effect'
 
-const { WorkerProgram } = await import('@systemfsoftware/effect-daemon-worker')
+const { WorkerProgram } = await import('@systemfsoftware/effect-daemon-process')
 
 const Order = Schema.Struct({
   act: Schema.Literals(['reject', 'vanish', 'block', 'sick', 'swell', 'serve', 'finish', 'refuse-to-leave']),

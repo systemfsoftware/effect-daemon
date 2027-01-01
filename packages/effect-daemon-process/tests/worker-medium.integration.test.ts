@@ -1,5 +1,5 @@
+import { WorkerMedium } from '@systemfsoftware/effect-daemon-process'
 import { Supervisor } from '@systemfsoftware/effect-daemon-spec'
-import { WorkerMedium } from '@systemfsoftware/effect-daemon-worker'
 import { Gherkin, Given, it, makeFeature, Then, When } from '@systemfsoftware/effect-gherkin-spec'
 import { Effect, Layer } from 'effect'
 import { type Act, endingOf, replacementOf } from './__fixtures__/worker-runs.js'

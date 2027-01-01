@@ -14,7 +14,6 @@ Extracted from `systemfsoftware/systemfsoftware` (core); package history came wi
 | `@systemfsoftware/effect-daemon-conformance` | 1.0.3   | yes         |
 | `@systemfsoftware/effect-daemon-process`     | 1.0.3   | yes         |
 | `@systemfsoftware/effect-daemon-socket`      | 1.0.3   | yes         |
-| `@systemfsoftware/effect-daemon-worker`      | 0.0.0   | yes         |
 | `@systemfsoftware/effect-daemon-cluster`     | 1.0.3   | yes         |
 
 ## Dependencies on core

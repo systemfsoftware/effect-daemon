@@ -8,7 +8,6 @@ Erlang/OTP-style supervision trees for Effect. A supervisor starts its children 
 | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
 | `@systemfsoftware/effect-daemon-spec`        | The supervision core: strategies, restart intensity, dynamic children and health latches, as a pure typed fold. | [README](packages/effect-daemon-spec/README.md)        |
 | `@systemfsoftware/effect-daemon-process`     | A medium that runs each child as an operating-system process.                                                   | [README](packages/effect-daemon-process/README.md)     |
-| `@systemfsoftware/effect-daemon-worker`      | A medium that runs each child as a worker thread, on Node.js and Bun.                                           | [README](packages/effect-daemon-worker/README.md)      |
 | `@systemfsoftware/effect-daemon-socket`      | A medium that supervises long-lived socket connections.                                                         | [README](packages/effect-daemon-socket/README.md)      |
 | `@systemfsoftware/effect-daemon-cluster`     | A medium over `effect/cluster`: entities and single-owner singletons.                                           | [README](packages/effect-daemon-cluster/README.md)     |
 | `@systemfsoftware/effect-daemon-conformance` | Checks a medium of your own against the spec with scripted child lifecycles.                                    | [README](packages/effect-daemon-conformance/README.md) |
@@ -19,7 +18,7 @@ Erlang/OTP-style supervision trees for Effect. A supervisor starts its children 
 pnpm add @systemfsoftware/effect-daemon-spec @systemfsoftware/conformance-spec effect
 ```
 
-Add the medium you supervise children with (`effect-daemon-process`, `effect-daemon-worker`, `effect-daemon-socket` or `effect-daemon-cluster`), and `effect-daemon-conformance` to prove a medium of your own.
+Add the medium you supervise children with (`effect-daemon-process`, `effect-daemon-socket` or `effect-daemon-cluster`), and `effect-daemon-conformance` to prove a medium of your own.
 
 ## Quick start
 

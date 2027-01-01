@@ -6,7 +6,17 @@
 
 // @public (undocumented)
 export namespace ProcessMedium {
-    export { ProcessConformanceDriverOptions, ProcessMediumOptions, conformanceDriver, declaration, fixtureReadyLine, layer, port };
+    export { ProcessConformanceDriverOptions, ProcessMediumOptions, conformanceDriver$1 as conformanceDriver, declaration$1 as declaration, fixtureReadyLine, layer$1 as layer, port$1 as port };
+}
+
+// @public (undocumented)
+export namespace WorkerMedium {
+    export { WorkerCommand, WorkerConformanceDriverOptions, WorkerMediumOptions, WorkerStartFailure, conformanceDriver, declaration, layer, port };
+}
+
+// @public (undocumented)
+export namespace WorkerProgram {
+    export { WorkerProgramOptions, run };
 }
 
 // (No @packageDocumentation comment for this package)

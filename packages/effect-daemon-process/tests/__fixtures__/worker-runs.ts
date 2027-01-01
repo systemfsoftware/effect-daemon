@@ -1,5 +1,5 @@
+import { WorkerMedium } from '@systemfsoftware/effect-daemon-process'
 import { Supervisor } from '@systemfsoftware/effect-daemon-spec'
-import { WorkerMedium } from '@systemfsoftware/effect-daemon-worker'
 import { Effect, Match, Option, Ref, Stream } from 'effect'
 
 const entry = new URL('./misbehaving.worker.ts', import.meta.url)

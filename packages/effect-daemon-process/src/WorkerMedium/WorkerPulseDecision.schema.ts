@@ -1,7 +1,7 @@
 import { Schema } from 'effect'
 
 const WorkerPulseDecisionTypeId: unique symbol = Symbol.for(
-  '@systemfsoftware/effect-daemon-worker/WorkerPulseDecision',
+  '@systemfsoftware/effect-daemon-process/WorkerPulseDecision',
 )
 type WorkerPulseDecisionTypeId = typeof WorkerPulseDecisionTypeId
 
